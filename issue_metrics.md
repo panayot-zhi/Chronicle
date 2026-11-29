@@ -2,23 +2,28 @@
 
 | Metric | Average | Median | 90th percentile |
 | --- | --- | --- | ---: |
-| Time to first response | 4 days, 9:24:04 | 1 day, 20:45:46 | 11 days, 9:29:37 |
-| Time to close | 4 days, 21:02:58 | 1 day, 12:43:15 | 15 days, 19:53:54 |
+| Time to first response | 3 days, 21:54:10 | 1 day, 17:40:55 | 9 days, 12:52:32 |
+| Time to close | 4 days, 19:13:57 | 1 day, 12:19:59 | 15 days, 3:33:24 |
 | Time to answer | None | None | None |
 
 | Metric | Count |
 | --- | ---: |
-| Number of items that remain open | 256 |
-| Number of items closed | 744 |
+| Number of items that remain open | 259 |
+| Number of items closed | 741 |
 | Total number of items created | 1000 |
 
 | Title | URL | Assignee | Author | Time to first response | Time to close | Time to answer |
 | --- | --- | --- | --- | --- | --- | --- |
+| Profile and reduce passive fold cost for join/child projections | https://github.com/Cratis/Chronicle/issues/6259 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Passive and decision reads decode events differently when the projection grain is on another silo | https://github.com/Cratis/Chronicle/issues/6258 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Observer state read joins every failed partition into one document and breaks at 16 MB | https://github.com/Cratis/Chronicle/issues/6257 | None | [einari](https://github.com/einari) | None | None | None |
+| Read many passive read models by key in one call | https://github.com/Cratis/Chronicle/issues/6256 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Docker images discard embedded mongod output, hiding why it aborts | https://github.com/Cratis/Chronicle/issues/6254 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Model-bound projections: composite keys for other child mappings ([Join]) and key-order check | https://github.com/Cratis/Chronicle/issues/6253 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Model-bound projections: composite child key on [ChildrenFrom] | https://github.com/Cratis/Chronicle/issues/6252 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:20:36 | None |
 | Bound observer-wide catch-up laps under sustained full-page appends | https://github.com/Cratis/Chronicle/issues/6248 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Design an exactly-once catch-up hand-over | https://github.com/Cratis/Chronicle/issues/6247 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Turn on bounded catch-up handover by default | https://github.com/Cratis/Chronicle/issues/6246 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 0:18:29 | None |
 | An observer with more than 16 MB of failed partitions cannot activate, and the observer list fails | https://github.com/Cratis/Chronicle/issues/6245 | None | [einari](https://github.com/einari) | None | None | None |
 | Fence late writes from abandoned subscriber calls before dispatching the next partition repair | https://github.com/Cratis/Chronicle/issues/6244 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A failed deferred subscription recovery leaves the observer disconnected but marked as subscribed | https://github.com/Cratis/Chronicle/issues/6243 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:53:34 | None |
@@ -131,8 +136,8 @@
 | Investigate per-event allocations when reading events for catch-up | https://github.com/Cratis/Chronicle/issues/6054 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 21:00:10 | None |
 | Check and record unique-constraint claims in batches on the SQL providers | https://github.com/Cratis/Chronicle/issues/6053 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 11:45:56 | None |
 | Enforce the profile time budget in the storage benchmark harness | https://github.com/Cratis/Chronicle/issues/6050 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12:40:32 | None |
-| Investigate wide timing spreads for concurrent appends to many sequences | https://github.com/Cratis/Chronicle/issues/6052 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 1:01:17 | None |
 | Run only meaningful parameter combinations in the append storage benchmarks | https://github.com/Cratis/Chronicle/issues/6051 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:00:51 | None |
+| Investigate wide timing spreads for concurrent appends to many sequences | https://github.com/Cratis/Chronicle/issues/6052 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 1:01:17 | None |
 | Benchmark warm, cold and post-crash grain activation for event sequences and observers | https://github.com/Cratis/Chronicle/issues/6045 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | EventImport cancellation spec intermittently fails with TaskCanceledException from Because() | https://github.com/Cratis/Chronicle/issues/6044 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 21:00:06 | None |
 | Storage benchmarks: SQL activation GetState, SQL Server and comparison-grade baselines | https://github.com/Cratis/Chronicle/issues/6042 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:37:41 | None |
@@ -148,12 +153,12 @@
 | hot-core-gate passes while a rerun of a failed integration job is still queued | https://github.com/Cratis/Chronicle/issues/6027 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12:54:12 | None |
 | CI test reliability: root-cause analysis and follow-ups | https://github.com/Cratis/Chronicle/issues/6026 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Kernel exits 70 at startup when the guarded administrator-roster append is rejected after fixture kernel retries | https://github.com/Cratis/Chronicle/issues/6025 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 14:02:56 | None |
-| CI aggregate step reports "Invalid/duplicate producer API identities: artifacts" although every producer job succeeded | https://github.com/Cratis/Chronicle/issues/6022 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 8:39:33 | None |
 | Replace fixed Task.Delay waits in integration specs with explicit readiness waits | https://github.com/Cratis/Chronicle/issues/6023 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 3:58:06 | None |
+| CI aggregate step reports "Invalid/duplicate producer API identities: artifacts" although every producer job succeeded | https://github.com/Cratis/Chronicle/issues/6022 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 8:39:33 | None |
 | Run a local build and analyzer preflight before pushing or folding a branch into a train | https://github.com/Cratis/Chronicle/issues/6024 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7 days, 13:21:48 | None |
 | Kernel graceful stop can exceed its timeout with unfinished append batches (exit 70) | https://github.com/Cratis/Chronicle/issues/6021 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| SQL clustering specs fail when an append is refused with 'Silo stopping' during node restart | https://github.com/Cratis/Chronicle/issues/6019 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 14:46:20 | None |
 | when_revising an_event_with_observers intermittently times out waiting for the replay job | https://github.com/Cratis/Chronicle/issues/6020 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7 days, 13:58:56 | None |
+| SQL clustering specs fail when an append is refused with 'Silo stopping' during node restart | https://github.com/Cratis/Chronicle/issues/6019 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 14:46:20 | None |
 | Appends are refused while a unique-constraint reindex started at registration is still pending | https://github.com/Cratis/Chronicle/issues/6012 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8:22:13 | None |
 | Standard Webhooks: HMAC v1 signing, verifier interoperability and key-rotation procedure | https://github.com/Cratis/Chronicle/issues/6010 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Event seeding silently skips seeds while a constraint index is being rebuilt | https://github.com/Cratis/Chronicle/issues/6009 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 12:11:17 | None |
@@ -290,9 +295,4 @@
 | Namespace append fence enforced by the kernel for every writer, and a namespace incarnation precondition | https://github.com/Cratis/Chronicle/issues/5772 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Read the Neo4j server address from a mounted file | https://github.com/Cratis/Chronicle/issues/5771 | None | [einari](https://github.com/einari) | None | 2:26:13 | None |
 | Code Health: Vault key store migrator and secret store to 9.5 | https://github.com/Cratis/Chronicle/issues/5768 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 5:07:08 | None |
-| Code Health: raise all files to 9.5 | https://github.com/Cratis/Chronicle/issues/5767 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 0:02:28 | None |
-| Observer registrations refused when a client's session and observer streams reach different silos | https://github.com/Cratis/Chronicle/issues/5766 | [woksin](https://github.com/woksin) | [jonmmo](https://github.com/jonmmo) | 0:08:11 | 4:34:10 | None |
-| Confirm the read guarantees state-aware authorization needs (admission freshness, change signal, lag behaviour) | https://github.com/Cratis/Chronicle/issues/5765 | None | [einari](https://github.com/einari) | None | 16:38:55 | None |
-| Upgrade to .NET 11 and drop .NET 8/9 | https://github.com/Cratis/Chronicle/issues/5763 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 13:38:10 | None |
-| A ReplayObserver job left in StartingSteps and thousands of expired failed jobs survive on 19.147.2 after #5667 | https://github.com/Cratis/Chronicle/issues/5762 | [einari](https://github.com/einari) | [einari](https://github.com/einari) | None | 7:34:20 | None |
-| Replay failures are reduc
+| Code Health: raise all files to 9.5 | https://github.com/Cratis/Chronicle/issues/5767 | [woksin](https://gith
