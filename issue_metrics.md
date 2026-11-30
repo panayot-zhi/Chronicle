@@ -2,23 +2,33 @@
 
 | Metric | Average | Median | 90th percentile |
 | --- | --- | --- | ---: |
-| Time to first response | 3 days, 21:54:10 | 1 day, 17:40:55 | 9 days, 12:52:32 |
-| Time to close | 4 days, 19:13:57 | 1 day, 12:19:59 | 15 days, 3:33:24 |
+| Time to first response | 3 days, 21:41:08 | 1 day, 20:45:46 | 9 days, 12:22:16 |
+| Time to close | 4 days, 16:52:43 | 1 day, 10:31:36 | 13 days, 17:35:13 |
 | Time to answer | None | None | None |
 
 | Metric | Count |
 | --- | ---: |
-| Number of items that remain open | 259 |
-| Number of items closed | 741 |
+| Number of items that remain open | 260 |
+| Number of items closed | 740 |
 | Total number of items created | 1000 |
 
 | Title | URL | Assignee | Author | Time to first response | Time to close | Time to answer |
 | --- | --- | --- | --- | --- | --- | --- |
-| Profile and reduce passive fold cost for join/child projections | https://github.com/Cratis/Chronicle/issues/6259 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Read-only exact lookup for a single event store | https://github.com/Cratis/Chronicle/issues/6280 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Ship a design-time registration host with Cratis.Chronicle | https://github.com/Cratis/Chronicle/issues/6279 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Code audit 2026-11-30: 11 defects | https://github.com/Cratis/Chronicle/issues/6277 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Unique constraints report false duplicates for distinct object and array keys | https://github.com/Cratis/Chronicle/issues/6276 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Orphaned read models quarantine whole databases and nothing can clear it (kernel crash-loops on startup) | https://github.com/Cratis/Chronicle/issues/6274 | [einari](https://github.com/einari) | [einari](https://github.com/einari) | None | None | None |
+| Spec shard refresh model assumes Core partition weights sum to 1 | https://github.com/Cratis/Chronicle/issues/6270 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:21:06 | None |
+| Flaky integration spec: for_Imports and_ordinary_appends_interleave races the import commit | https://github.com/Cratis/Chronicle/issues/6269 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4:33:01 | None |
+| 19.197.2 does not start on a store last run on 19.195.1: provenance inventory failure is reported as a System store access error | https://github.com/Cratis/Chronicle/issues/6267 | [einari](https://github.com/einari) | [einari](https://github.com/einari) | None | 6:12:44 | None |
+| Expose a sink-commit position so a projection's readers can tell stale documents from current ones | https://github.com/Cratis/Chronicle/issues/6265 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Stop using OneOf members on Cratis monads | https://github.com/Cratis/Chronicle/issues/6263 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Profile and reduce passive fold cost for join/child projections | https://github.com/Cratis/Chronicle/issues/6259 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:14:10 | None |
 | Passive and decision reads decode events differently when the projection grain is on another silo | https://github.com/Cratis/Chronicle/issues/6258 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Observer state read joins every failed partition into one document and breaks at 16 MB | https://github.com/Cratis/Chronicle/issues/6257 | None | [einari](https://github.com/einari) | None | None | None |
 | Read many passive read models by key in one call | https://github.com/Cratis/Chronicle/issues/6256 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Docker images discard embedded mongod output, hiding why it aborts | https://github.com/Cratis/Chronicle/issues/6254 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Docker images discard embedded mongod output, hiding why it aborts | https://github.com/Cratis/Chronicle/issues/6254 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 9:36:25 | None |
 | Model-bound projections: composite keys for other child mappings ([Join]) and key-order check | https://github.com/Cratis/Chronicle/issues/6253 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Model-bound projections: composite child key on [ChildrenFrom] | https://github.com/Cratis/Chronicle/issues/6252 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:20:36 | None |
 | Bound observer-wide catch-up laps under sustained full-page appends | https://github.com/Cratis/Chronicle/issues/6248 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -38,7 +48,7 @@
 | Give the affected-tests pilot an end date: replace the full test run or stop | https://github.com/Cratis/Chronicle/issues/6227 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Development image keeps running after a supervised process aborts | https://github.com/Cratis/Chronicle/issues/6226 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Add opt-in event-time review and tail-pin analyzers | https://github.com/Cratis/Chronicle/issues/6224 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Kernel and client compiled against Cratis.Choreography.Availability interfaces removed in Choreography 2.11.0 | https://github.com/Cratis/Chronicle/issues/6221 | [woksin](https://github.com/woksin) | [einari](https://github.com/einari) | None | None | None |
+| Kernel and client compiled against Cratis.Choreography.Availability interfaces removed in Choreography 2.11.0 | https://github.com/Cratis/Chronicle/issues/6221 | [woksin](https://github.com/woksin) | [einari](https://github.com/einari) | 3 days, 12:08:20 | 3 days, 12:08:21 | None |
 | Client 19.180.8+ loses its session shortly after connecting and never recovers (token cache binding change?) | https://github.com/Cratis/Chronicle/issues/6212 | None | [einari](https://github.com/einari) | None | 0:51:28 | None |
 | A failed catch-up acknowledgement releases the job's ownership, allowing a duplicate catch-up | https://github.com/Cratis/Chronicle/issues/6207 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Authorize job stop, resume and delete per client and event store | https://github.com/Cratis/Chronicle/issues/6205 | None | [woksin](https://github.com/woksin) | None | None | None |
@@ -217,7 +227,7 @@
 | Start a constraint reindex from the Workbench | https://github.com/Cratis/Chronicle/issues/5888 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 16:01:01 | None |
 | Code Health: lift EventTypeRegistrar to 9.5 | https://github.com/Cratis/Chronicle/issues/5889 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 19:37:54 | None |
 | Protected value fails to unwrap with an OAEP decoding error on every read | https://github.com/Cratis/Chronicle/issues/5887 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 17:26:10 | None |
-| Prune the shared NuGet cache on a key miss | https://github.com/Cratis/Chronicle/issues/5885 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Prune the shared NuGet cache on a key miss | https://github.com/Cratis/Chronicle/issues/5885 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 16 days, 15:38:34 | None |
 | Reducer access-withdrawn spec asserts observer cleanup before it completes | https://github.com/Cratis/Chronicle/issues/5882 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1:44:50 | None |
 | CI speed: shorten the dotnet-build-development critical path before integration shards | https://github.com/Cratis/Chronicle/issues/5881 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:22:53 | None |
 | Changing a constraint refuses governed appends for the whole reindex | https://github.com/Cratis/Chronicle/issues/5880 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6 days, 15:17:11 | None |
@@ -285,14 +295,4 @@
 | Docs: add a Kubernetes hosting guide with a reference manifest, probes, PodDisruptionBudget and NetworkPolicy | https://github.com/Cratis/Chronicle/issues/5793 | [einari](https://github.com/einari) | [einari](https://github.com/einari) | None | 15:39:58 | None |
 | Memory scales with resident observer, reactor and reducer grain activations; idle ones are never released | https://github.com/Cratis/Chronicle/issues/5792 | [einari](https://github.com/einari) | [einari](https://github.com/einari) | None | 13:55:21 | None |
 | Flaky: with_concurrent_appends_racing_a_closing_event | https://github.com/Cratis/Chronicle/issues/5790 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Reactor misses events appended right after registration until the observer watchdog runs | https://github.com/Cratis/Chronicle/issues/5786 | [einari](https://github.com/einari) | [einari](https://github.com/einari) | None | 3:29:51 | None |
-| Auth-disabled kernel maps AuthorizationController without Identity services (500 on /Authentication/Authenticate) | https://github.com/Cratis/Chronicle/issues/5784 | [einari](https://github.com/einari) | [woksin](https://github.com/woksin) | None | 8:23:24 | None |
-| Flaky: for_DatabaseSchemaLock should_reacquire_after_the_other_session_releases (SQL Server) | https://github.com/Cratis/Chronicle/issues/5783 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Erasing personal data times out with many event stores since 19.147.0 | https://github.com/Cratis/Chronicle/issues/5781 | [einari](https://github.com/einari) | [einari](https://github.com/einari) | None | 1:53:06 | None |
-| Setup and defaults streamlining | https://github.com/Cratis/Chronicle/issues/5778 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Chaos testing: durability rig for the kernel and clients | https://github.com/Cratis/Chronicle/issues/5777 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3 days, 21:40:31 | None |
-| Flaky: for_ReducerDispatcher when_dispatching_a_page and_a_partition_is_unchanged | https://github.com/Cratis/Chronicle/issues/5776 | [woksin](https://github.com/woksin) | [einari](https://github.com/einari) | 10:49:07 | 4 days, 1:08:23 | None |
-| Namespace append fence enforced by the kernel for every writer, and a namespace incarnation precondition | https://github.com/Cratis/Chronicle/issues/5772 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Read the Neo4j server address from a mounted file | https://github.com/Cratis/Chronicle/issues/5771 | None | [einari](https://github.com/einari) | None | 2:26:13 | None |
-| Code Health: Vault key store migrator and secret store to 9.5 | https://github.com/Cratis/Chronicle/issues/5768 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 5:07:08 | None |
-| Code Health: raise all files to 9.5 | https://github.com/Cratis/Chronicle/issues/5767 | [woksin](https://gith
+| Reactor misses events appended right after registration until the observer watchdog runs | https://github.com/Cratis/Chronicle/issues/5786 | [einari](https://githu
