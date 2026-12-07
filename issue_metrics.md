@@ -32,7 +32,7 @@
 | Retry transient connection failures for cluster database queries during kernel startup | https://github.com/Cratis/Chronicle/issues/6591 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:57:52 | None |
 | Honor cancellation during cluster scope preparation for retried SQL reads | https://github.com/Cratis/Chronicle/issues/6589 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 13:06:29 | None |
 | Don't retry Compensate calls from the .NET client when the kernel is unavailable | https://github.com/Cratis/Chronicle/issues/6585 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Check that an observer held for a cursor ahead of the log raises a visible alert | https://github.com/Cratis/Chronicle/issues/6584 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Check that an observer held for a cursor ahead of the log raises a visible alert | https://github.com/Cratis/Chronicle/issues/6584 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Local SQL Server spec runs abort after all tests finish on ARM64 Docker | https://github.com/Cratis/Chronicle/issues/6583 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Retry transient EF connection opens on the SQL storage startup path | https://github.com/Cratis/Chronicle/issues/6581 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8:16:40 | None |
 | Count failed partitions for observer listings without a per-observer lookup in MongoDB | https://github.com/Cratis/Chronicle/issues/6575 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 18:13:45 | None |
@@ -76,7 +76,7 @@
 | Use batch registration for event type discovery on startup | https://github.com/Cratis/Chronicle/issues/6524 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Set an explicit operation budget on Vault key reads | https://github.com/Cratis/Chronicle/issues/6523 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Profile pattern facet allocation before adding a cache | https://github.com/Cratis/Chronicle/issues/6522 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Isolate decode errors and subscriber exceptions in the read-model watcher | https://github.com/Cratis/Chronicle/issues/6521 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Isolate decode errors and subscriber exceptions in the read-model watcher | https://github.com/Cratis/Chronicle/issues/6521 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Release a read-model window in one bounded batch | https://github.com/Cratis/Chronicle/issues/6520 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Expose coordinated keepalive and deadline settings on the Kotlin channel | https://github.com/Cratis/Chronicle/issues/6519 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Track the real Kotlin channel state instead of a latched isConnected | https://github.com/Cratis/Chronicle/issues/6518 | None | [woksin](https://github.com/woksin) | None | None | None |
@@ -87,7 +87,7 @@
 | Decide whether overload and a missing writable primary make the kernel not ready | https://github.com/Cratis/Chronicle/issues/6513 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Move certificate refresh and expiry reporting off the handshake path | https://github.com/Cratis/Chronicle/issues/6512 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Share a bounded database-name listing refresh instead of listing under a lock | https://github.com/Cratis/Chronicle/issues/6511 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Configure explicit Neo4j driver budgets and track retained driver count | https://github.com/Cratis/Chronicle/issues/6510 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Configure explicit Neo4j driver budgets and track retained driver count | https://github.com/Cratis/Chronicle/issues/6510 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Batch Neo4j graph reads and writes per changeset under the projection lock | https://github.com/Cratis/Chronicle/issues/6509 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Use a verified incremental snapshot for administrator roster decisions | https://github.com/Cratis/Chronicle/issues/6508 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Index behavior pattern reads and cleanup by scope | https://github.com/Cratis/Chronicle/issues/6507 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 14:50:11 | None |
@@ -97,7 +97,7 @@
 | Persist progress and project only needed fields in event type generation backfill | https://github.com/Cratis/Chronicle/issues/6503 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Precompile migration transforms and stop silently copying content when a transform fails | https://github.com/Cratis/Chronicle/issues/6502 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Migrate only the required generation chain for a pinned event | https://github.com/Cratis/Chronicle/issues/6501 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Share and serialize server instance polls across subscribers | https://github.com/Cratis/Chronicle/issues/6500 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Share and serialize server instance polls across subscribers | https://github.com/Cratis/Chronicle/issues/6500 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Jitter and bound observer watchdog dispatch across registrations | https://github.com/Cratis/Chronicle/issues/6499 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 14:50:50 | None |
 | Cache definition lookups and parsed schemas by revision on occurrence ingress | https://github.com/Cratis/Chronicle/issues/6498 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Remove the redundant page read after a materialized read-model change notification | https://github.com/Cratis/Chronicle/issues/6497 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -196,7 +196,7 @@
 | Determine safe bounds and runner cost for database delay, invalid events and a six-hour soak | https://github.com/Cratis/Chronicle/issues/6369 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Check reconnect, memory and rolling-restart recovery under load every night | https://github.com/Cratis/Chronicle/issues/6368 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Rehearse a registration storm and decide from numbers whether any admission gate changes | https://github.com/Cratis/Chronicle/issues/6367 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Gate pull requests on the counted cost of an unchanged registration | https://github.com/Cratis/Chronicle/issues/6366 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Gate pull requests on the counted cost of an unchanged registration | https://github.com/Cratis/Chronicle/issues/6366 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Skip the state write and read-model reload in Projection.SetDefinition when the definition is unchanged | https://github.com/Cratis/Chronicle/issues/6365 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3 days, 5:21:28 | None |
 | Count the kernel work left when clients resend unchanged definitions | https://github.com/Cratis/Chronicle/issues/6364 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Answer an unchanged registration from a hash of applied definitions, once per event store, without the payload | https://github.com/Cratis/Chronicle/issues/6363 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -315,4 +315,4 @@
 | AppendedEventsQueues grain stops answering SpillToCatchup, so appends to the namespace return AppendOutcomeUnknown until the silo restarts | https://github.com/Cratis/Chronicle/issues/6188 | [woksin](https://github.com/woksin) | [einari](https://github.com/einari) | None | 21:54:39 | None |
 | Release delivery fences on evidence instead of waiting the full hold when the subscriber's silo is dead | https://github.com/Cratis/Chronicle/issues/6182 | None | [einari](https://github.com/einari) | None | None | None |
 | PostgreSQL clustering specs intermittently miss delivery after a node restart | https://github.com/Cratis/Chronicle/issues/6179 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Grandchild parent lookup: scope deeper levels and child updates to the event's root; MongoDB scoped lookup polish | https://github.com/Cratis/Chronicle/issues/6176 | [woksin](https://github.com/wo
+| Grandchild parent lookup: scope deeper le
