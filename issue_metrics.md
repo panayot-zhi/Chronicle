@@ -2,34 +2,73 @@
 
 | Metric | Average | Median | 90th percentile |
 | --- | --- | --- | ---: |
-| Time to first response | 2 days, 22:02:49 | 21:13:34 | 9 days, 7:19:37 |
-| Time to close | 4 days, 5:38:26 | 1 day, 15:49:34 | 12 days, 3:18:04 |
+| Time to first response | 2 days, 17:53:47 | 17:07:48 | 9 days, 7:19:37 |
+| Time to close | 4 days, 2:57:07 | 1 day, 12:22:39 | 11 days, 21:12:29 |
 | Time to answer | None | None | None |
 
 | Metric | Count |
 | --- | ---: |
-| Number of items that remain open | 345 |
-| Number of items closed | 655 |
+| Number of items that remain open | 339 |
+| Number of items closed | 661 |
 | Total number of items created | 1000 |
 
 | Title | URL | Assignee | Author | Time to first response | Time to close | Time to answer |
 | --- | --- | --- | --- | --- | --- | --- |
+| Compatibility-mode event store subscriptions can report ready before the observer listens to their event types | https://github.com/Cratis/Chronicle/issues/6802 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Time-zone-aware schedule rules (IANA zone, DST-stable wall time) | https://github.com/Cratis/Chronicle/issues/6801 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Events delivered while an event store subscription is being removed are skipped without being forwarded | https://github.com/Cratis/Chronicle/issues/6800 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Kernel reconcile can replace a live subscription while a replay owns it | https://github.com/Cratis/Chronicle/issues/6798 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| SQL migration IDs sort by name, so a migration can run before the table it depends on | https://github.com/Cratis/Chronicle/issues/6797 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Reactor results cannot carry decision reads, only explicit concurrency scopes | https://github.com/Cratis/Chronicle/issues/6795 | None | [woksin](https://github.com/woksin) | None | None | None |
+| MongoDB sink: resolve referenced ($ref) child collections through the shared schema-path helpers | https://github.com/Cratis/Chronicle/issues/6794 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Projection observers left Disconnected are never subscribed again | https://github.com/Cratis/Chronicle/issues/6789 | [woksin](https://github.com/woksin) | [einari](https://github.com/einari) | 3:21:39 | 1:53:43 | None |
+| Shared schema-path helpers do not enter referenced ($ref) child collections: engine key coercion and SQL child placement | https://github.com/Cratis/Chronicle/issues/6788 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:41:43 | None |
+| MongoDB sink: referenced ($ref) child collections are not resolved by schema-path lookups or whole-list conversion | https://github.com/Cratis/Chronicle/issues/6787 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:06:07 | None |
+| MongoDB sink stores child documents from a whole-list replacement without the write-path conversion | https://github.com/Cratis/Chronicle/issues/6783 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:42:40 | None |
+| In-memory sink: root-scoped child lookup never finds a root with a composite key | https://github.com/Cratis/Chronicle/issues/6782 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8:35:55 | None |
+| SQL Server: EF key comparers on BIN2 encryption-key and V2 unique-constraint identifiers are case-insensitive | https://github.com/Cratis/Chronicle/issues/6779 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:03:44 | None |
+| SQL spelling conformance specs never run: their inherited facts are private | https://github.com/Cratis/Chronicle/issues/6776 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 10:53:27 | None |
+| RemoveNamespace: accept an expected incarnation and report absent vs unfenced | https://github.com/Cratis/Chronicle/issues/6768 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Close a namespace to writers and drain it without dropping it (consistent final backup) | https://github.com/Cratis/Chronicle/issues/6767 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Stage protected public events durably before publication, with compliance encryption and subject-key erasure | https://github.com/Cratis/Chronicle/issues/6766 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Schema command (--migrate-only / --verify-schema) does not cancel cleanly on SIGTERM | https://github.com/Cratis/Chronicle/issues/6763 | None | [woksin](https://github.com/woksin) | None | 5:13:14 | None |
+| SQL Server: index event-sequence CorrelationId | https://github.com/Cratis/Chronicle/issues/6761 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:42:52 | None |
+| SQLite event sequence date-range queries fail: Occurred filter cannot be translated | https://github.com/Cratis/Chronicle/issues/6759 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:01:02 | None |
+| Rehearsal and branch support in the other Chronicle clients | https://github.com/Cratis/Chronicle/issues/6756 | None | [einari](https://github.com/einari) | None | None | None |
+| Workbench: rehearsals, branches, leases and merges | https://github.com/Cratis/Chronicle/issues/6755 | None | [einari](https://github.com/einari) | None | None | None |
+| Keep rehearsal and branch copies correct under replay, redaction, revision and key deletion | https://github.com/Cratis/Chronicle/issues/6754 | None | [einari](https://github.com/einari) | None | None | None |
+| Client API for rehearsals and branches (.NET) | https://github.com/Cratis/Chronicle/issues/6753 | None | [einari](https://github.com/einari) | None | None | None |
+| Branch lease lifecycle | https://github.com/Cratis/Chronicle/issues/6752 | None | [einari](https://github.com/einari) | None | None | None |
+| Merging rehearsals and branches | https://github.com/Cratis/Chronicle/issues/6751 | None | [einari](https://github.com/einari) | None | None | None |
+| Appending in rehearsals and branches: concurrency, unique constraints and sequence scope | https://github.com/Cratis/Chronicle/issues/6750 | None | [einari](https://github.com/einari) | None | None | None |
+| Snapshot branches: fork point, continued sequence numbers and copy on write | https://github.com/Cratis/Chronicle/issues/6749 | None | [einari](https://github.com/einari) | None | None | None |
+| Live rehearsal observation: merge main and rehearsal by watermark | https://github.com/Cratis/Chronicle/issues/6748 | None | [einari](https://github.com/einari) | None | None | None |
+| Overlay sink: read-through to the origin, copy on first write and tombstones | https://github.com/Cratis/Chronicle/issues/6747 | None | [einari](https://github.com/einari) | None | None | None |
+| Rehearsals and branches: branch catalog and physical layout | https://github.com/Cratis/Chronicle/issues/6746 | None | [einari](https://github.com/einari) | None | None | None |
+| Let clients know whether a projection has caught up for the event types it handles | https://github.com/Cratis/Chronicle/issues/6740 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Removing a namespace while another silo is still creating it reports NamespaceRemovalOutcomeUnknown (PostgreSQL) | https://github.com/Cratis/Chronicle/issues/6738 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Fence replay ownership by job id for legacy reports, cleanup and replaced jobs | https://github.com/Cratis/Chronicle/issues/6735 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Fence replay refusals and job cleanup by job id, like replay completions | https://github.com/Cratis/Chronicle/issues/6733 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4:09:15 | None |
+| CI: Affected tests (pilot) failing repeatedly | https://github.com/Cratis/Chronicle/issues/6723 | [woksin](https://github.com/woksin) | [github-actions[bot]](https://github.com/github-actions[bot]) | 5:32:05 | 6:36:51 | None |
+| Set CratisTypeDiscoveryExcludeObsolete once Fundamentals ships it | https://github.com/Cratis/Chronicle/issues/6722 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8:10:35 | None |
+| Every-silo namespace cache eviction: readmission gap, hung-silo timing and spec gaps | https://github.com/Cratis/Chronicle/issues/6721 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4:47:54 | None |
+| Prove every-silo namespace cache eviction on SQL with a multi-node SqlClustering spec | https://github.com/Cratis/Chronicle/issues/6719 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 10:10:22 | None |
 | Namespace removal: reconcile needs durable per-operation drop evidence, not just data absence | https://github.com/Cratis/Chronicle/issues/6716 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Evict node-local MongoDB namespace caches on every silo after a namespace is removed | https://github.com/Cratis/Chronicle/issues/6713 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Evict node-local MongoDB namespace caches on every silo after a namespace is removed | https://github.com/Cratis/Chronicle/issues/6713 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 10:21:45 | None |
 | Move the Workbench to npm @cratis/arc 25.x to match the .NET Arc proxy generator | https://github.com/Cratis/Chronicle/issues/6709 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:51:51 | None |
-| Refuse namespace removal reconciliation while an abandoned drop is still running | https://github.com/Cratis/Chronicle/issues/6705 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Evict MongoDB node-local namespace caches after a reconciled namespace drop | https://github.com/Cratis/Chronicle/issues/6706 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Evict MongoDB node-local namespace caches after a reconciled namespace drop | https://github.com/Cratis/Chronicle/issues/6706 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 11:38:38 | None |
+| Refuse namespace removal reconciliation while an abandoned drop is still running | https://github.com/Cratis/Chronicle/issues/6705 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 11:21:18 | None |
 | Let the live delivery cap default on by spilling saturated dependent work to catch-up | https://github.com/Cratis/Chronicle/issues/6704 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Fence observer replay completions by job id | https://github.com/Cratis/Chronicle/issues/6699 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Workbench: understand the nullable format marker on event schema properties | https://github.com/Cratis/Chronicle/issues/6697 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Fence observer replay completions by job id | https://github.com/Cratis/Chronicle/issues/6699 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:28:25 | None |
+| Workbench: understand the nullable format marker on event schema properties | https://github.com/Cratis/Chronicle/issues/6697 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:04:48 | None |
+| Live namespace listing keeps a closing namespace until its listing is deleted | https://github.com/Cratis/Chronicle/issues/6694 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 2:22:48 | None |
 | Namespace removal: a grain released after VerifyDropped may flush unchecked | https://github.com/Cratis/Chronicle/issues/6692 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Namespace removal: diagnose reaction settlement stalls specifically | https://github.com/Cratis/Chronicle/issues/6691 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Live namespace listing keeps a closing namespace until its listing is deleted | https://github.com/Cratis/Chronicle/issues/6694 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Namespace removal: operators cannot reconcile an outstanding Drop or DeleteListing | https://github.com/Cratis/Chronicle/issues/6693 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:52:09 | None |
 | Startup task exits 70 on a transient SQL connection timeout instead of retrying | https://github.com/Cratis/Chronicle/issues/6687 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2:50:16 | None |
 | sql-clustering-integration-specs flakes on cluster start (exit 70) and graceful stop | https://github.com/Cratis/Chronicle/issues/6686 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5:31:40 | None |
 | Admit Screenplay ESM v68 projection templates in conformance | https://github.com/Cratis/Chronicle/issues/6684 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:43:49 | None |
-| Drop a removed namespace's data on the SQL storage providers | https://github.com/Cratis/Chronicle/issues/6682 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Drop a removed namespace's data on the SQL storage providers | https://github.com/Cratis/Chronicle/issues/6682 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 3:58:21 | None |
 | Close the remaining gaps in the MongoDB drain before dropping a removed namespace | https://github.com/Cratis/Chronicle/issues/6679 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4:31:09 | None |
 | Fence namespace removal against concurrent re-registration and writes | https://github.com/Cratis/Chronicle/issues/6678 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 13:33:04 | None |
 | Cancelled read-model observation streams keep running in the kernel and exhaust the client's HTTP/2 connection | https://github.com/Cratis/Chronicle/issues/6675 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:44:12 | None |
@@ -90,8 +129,8 @@
 | SqlServer clustering specs fail at startup on pre-login handshake timeouts (exit 70) when three nodes start | https://github.com/Cratis/Chronicle/issues/6568 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 18:41:47 | None |
 | Decide event type re-registration metadata: single and batch paths differ | https://github.com/Cratis/Chronicle/issues/6567 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3 days, 19:35:04 | None |
 | Bound the live-dispatch queue of an event sequence and spill to catch-up when it is full | https://github.com/Cratis/Chronicle/issues/6565 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3 days, 14:05:53 | None |
+| Audit event-log indexes against real usage and append cost | https://github.com/Cratis/Chronicle/issues/6562 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Skip projection change-notification work for read models nobody watches | https://github.com/Cratis/Chronicle/issues/6563 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Audit event-log indexes against real usage and append cost | https://github.com/Cratis/Chronicle/issues/6562 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Read the next page of events while the current page is being delivered during catch-up and replay | https://github.com/Cratis/Chronicle/issues/6564 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Record a cancelled registration outcome when a reactor or reducer stream closes before verification ends | https://github.com/Cratis/Chronicle/issues/6561 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 6:54:49 | None |
 | Kernel: apply backpressure to an event store whose call queue is over its limit | https://github.com/Cratis/Chronicle/issues/6555 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 3:10:44 | None |
@@ -99,7 +138,7 @@
 | Kernel: log why a client connect handshake or keep-alive is refused | https://github.com/Cratis/Chronicle/issues/6554 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | .NET client reconnects wait forever on a connect attempt stuck in the handshake | https://github.com/Cratis/Chronicle/issues/6550 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 19:29:50 | None |
 | Sink fallback parent lookup doubles root-qualified paths for parents at depth 2 or more | https://github.com/Cratis/Chronicle/issues/6549 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 10:30:17 | None |
-| Event store subscriptions lose event types when clients on different releases register the same subscription | https://github.com/Cratis/Chronicle/issues/6547 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Event store subscriptions lose event types when clients on different releases register the same subscription | https://github.com/Cratis/Chronicle/issues/6547 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Recommendation reads fail after a restart (unknown replay-candidate reason discriminator), half-removing unseen observers | https://github.com/Cratis/Chronicle/issues/6545 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:23:59 | None |
 | Key comparison matches different values when converting the lookup key loses information | https://github.com/Cratis/Chronicle/issues/6544 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Keep a failed projection definition out of the grain and finish evolution after a commit-then-throw | https://github.com/Cratis/Chronicle/issues/6541 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -180,8 +219,8 @@
 | Measure and bound replayable body buffering for OAuth webhooks | https://github.com/Cratis/Chronicle/issues/6463 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Measure repeated webhook OAuth validation and back off failed acquisitions | https://github.com/Cratis/Chronicle/issues/6462 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Measure SQL index candidates for correlation search and per-type tails | https://github.com/Cratis/Chronicle/issues/6461 | None | [woksin](https://github.com/woksin) | None | None | None |
-| SQL failed partitions: save in chunks instead of one lookup and upsert per row | https://github.com/Cratis/Chronicle/issues/6460 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Index SQL reminder range and grain reads, and measure startup hash repair | https://github.com/Cratis/Chronicle/issues/6459 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| SQL failed partitions: save in chunks instead of one lookup and upsert per row | https://github.com/Cratis/Chronicle/issues/6460 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8 days, 16:28:59 | None |
+| Index SQL reminder range and grain reads, and measure startup hash repair | https://github.com/Cratis/Chronicle/issues/6459 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8 days, 16:29:02 | None |
 | Distinguish a missing event generation from fallback schema resolution | https://github.com/Cratis/Chronicle/issues/6458 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Investigate repeated MongoDB append-batch preparation after collision | https://github.com/Cratis/Chronicle/issues/6457 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Avoid document-by-document cleanup of a MongoDB replay shadow on a fresh replay | https://github.com/Cratis/Chronicle/issues/6456 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 20:56:43 | None |
@@ -197,9 +236,9 @@
 | Project MongoDB tail sequence numbers and avoid redundant index checks | https://github.com/Cratis/Chronicle/issues/6446 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 17:11:45 | None |
 | Share cancellable SQL live-query polling for equivalent subscriptions | https://github.com/Cratis/Chronicle/issues/6445 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Index observer handled counts by observer id | https://github.com/Cratis/Chronicle/issues/6444 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 17:11:58 | None |
-| SQL event store: compute the event histogram in the database instead of loading every timestamp | https://github.com/Cratis/Chronicle/issues/6443 | None | [woksin](https://github.com/woksin) | None | None | None |
+| SQL event store: compute the event histogram in the database instead of loading every timestamp | https://github.com/Cratis/Chronicle/issues/6443 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8 days, 9:33:39 | None |
 | Avoid tracked whole-table loads on SQL sink candidate-query fallbacks | https://github.com/Cratis/Chronicle/issues/6442 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Stop persisting the failed-partition list inside the SQL observer-state row | https://github.com/Cratis/Chronicle/issues/6441 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Stop persisting the failed-partition list inside the SQL observer-state row | https://github.com/Cratis/Chronicle/issues/6441 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8 days, 6:58:36 | None |
 | Reduce storage polling in WaitForCompletion | https://github.com/Cratis/Chronicle/issues/6440 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Avoid vault-wide key enumeration on affected Azure Key Vault storage paths | https://github.com/Cratis/Chronicle/issues/6439 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Bound MongoDB stream-scoped unique constraint collections | https://github.com/Cratis/Chronicle/issues/6438 | None | [woksin](https://github.com/woksin) | None | None | None |
@@ -223,16 +262,16 @@
 | Detect an observer checkpoint ahead of a regressed event tail | https://github.com/Cratis/Chronicle/issues/6420 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 17:14:38 | None |
 | SqlServer clustering specs intermittently fail: Execution Timeout in DatabaseSchemaLock at startup (exit 70) | https://github.com/Cratis/Chronicle/issues/6419 | None | [cratis-direct[bot]](https://github.com/cratis-direct[bot]) | 11:02:31 | 11:02:32 | None |
 | SQL child-to-parent lookup scans whole JSON documents, so no declared index can serve it | https://github.com/Cratis/Chronicle/issues/6418 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Add MongoDB and SQL specs for looking up a single read model definition | https://github.com/Cratis/Chronicle/issues/6416 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Add MongoDB and SQL specs for looking up a single read model definition | https://github.com/Cratis/Chronicle/issues/6416 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7 days, 9:02:16 | None |
 | Establish how the direct-child sink fallback resolves when the parent is the root | https://github.com/Cratis/Chronicle/issues/6413 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:22:55 | None |
 | Declared read-model index on a child identifier is not used by the child-to-parent lookup | https://github.com/Cratis/Chronicle/issues/6414 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 1:23:29 | None |
-| Keep the partition out of subscriber call timeout messages | https://github.com/Cratis/Chronicle/issues/6411 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Keep the partition out of subscriber call timeout messages | https://github.com/Cratis/Chronicle/issues/6411 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7 days, 6:24:56 | None |
 | Workbench: read model instance key is not resolved consistently (Id vs id vs _id), so Time Machine and Time Scrubber stay disabled | https://github.com/Cratis/Chronicle/issues/6408 | [einari](https://github.com/einari) | [einari](https://github.com/einari) | None | None | None |
 | Pinned Screenplay projection examples still at 6.38.0 after Screenplay 7.1.0 upgrade | https://github.com/Cratis/Chronicle/issues/6399 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:10:43 | None |
 | Keep the event source out of subscriber response-timeout messages and failure records | https://github.com/Cratis/Chronicle/issues/6395 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 13:04:59 | None |
 | GetInstances hides child-only projection roots stored as uninitialized | https://github.com/Cratis/Chronicle/issues/6394 | None | [einari](https://github.com/einari) | None | 1 day, 9:42:27 | None |
-| Held-silo KernelHost specs flake on a port already in use | https://github.com/Cratis/Chronicle/issues/6383 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Scoped appends are not re-validated when a duplicate sequence number forces a retry | https://github.com/Cratis/Chronicle/issues/6376 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Held-silo KernelHost specs flake on a port already in use | https://github.com/Cratis/Chronicle/issues/6383 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8 days, 6:50:43 | None |
+| Scoped appends are not re-validated when a duplicate sequence number forces a retry | https://github.com/Cratis/Chronicle/issues/6376 | None | [woksin](https://github.com/woksin) | None | 8 days, 10:09:40 | None |
 | Replay recommendation is not stored after the observer fails to re-subscribe in time, and no error is logged | https://github.com/Cratis/Chronicle/issues/6375 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:42:49 | None |
 | A projection whose definition gains event types is neither re-subscribed nor replayed | https://github.com/Cratis/Chronicle/issues/6374 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4:40:10 | None |
 | Measure Orleans guard settings before changing kernel defaults | https://github.com/Cratis/Chronicle/issues/6372 | None | [woksin](https://github.com/woksin) | None | None | None |
@@ -251,7 +290,7 @@
 | Count kernel registrations by kind and outcome and measure their phases | https://github.com/Cratis/Chronicle/issues/6359 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3 days, 3:35:34 | None |
 | Fail the nightly gate when a steady-state MongoDB lookup scans past its results | https://github.com/Cratis/Chronicle/issues/6358 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Repair the nightly benchmark run: bound it, store allocations, fail on regression, compile every project | https://github.com/Cratis/Chronicle/issues/6357 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Add a production-shaped load generator with a full-size and a tenth-size profile for benchmarks and rigs | https://github.com/Cratis/Chronicle/issues/6356 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Add a production-shaped load generator with a full-size and a tenth-size profile for benchmarks and rigs | https://github.com/Cratis/Chronicle/issues/6356 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9 days, 7:13:14 | None |
 | Rebuild deferred child events from replayed history without losing pending children | https://github.com/Cratis/Chronicle/issues/6355 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Stop transferring every projection future on each handled event and index futures by the parent they await | https://github.com/Cratis/Chronicle/issues/6354 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Park projection futures that do not resolve instead of retrying them forever, and never drop them | https://github.com/Cratis/Chronicle/issues/6353 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -266,44 +305,4 @@
 | Issue one shared storage read when a dormant observer is missing from the durable subscription cache | https://github.com/Cratis/Chronicle/issues/6344 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Stop reactor and reducer reconnect loops in the .NET client from blocking a thread on connect | https://github.com/Cratis/Chronicle/issues/6343 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5:40:13 | None |
 | Add jitter to the .NET client's connection watchdog backoff and first reconnect attempt | https://github.com/Cratis/Chronicle/issues/6342 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:05:08 | None |
-| Expose client startup state and projection-path freshness without side effects | https://github.com/Cratis/Chronicle/issues/6341 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:58:55 | None |
-| Reset the .NET client session after a lasting 'connection not available' refusal, at a bounded rate | https://github.com/Cratis/Chronicle/issues/6340 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:38:15 | None |
-| Investigate which managed types occupy the heap before an out-of-memory exit | https://github.com/Cratis/Chronicle/issues/6339 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Register process memory instruments when each silo starts | https://github.com/Cratis/Chronicle/issues/6338 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:29:21 | None |
-| Write a configured crash dump before the kernel exits with code 70 on a terminating unhandled exception | https://github.com/Cratis/Chronicle/issues/6337 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Record events and bytes per storage read and warn once when a single read or reply is large | https://github.com/Cratis/Chronicle/issues/6336 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Report the size of appended events, then allow an operator to refuse events above a configured size | https://github.com/Cratis/Chronicle/issues/6335 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Bound an event cursor batch by bytes so a read of large events is not converted 1,000 at a time | https://github.com/Cratis/Chronicle/issues/6334 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Bound the reads that collect a whole event cursor into one list, and never return a cut list as complete | https://github.com/Cratis/Chronicle/issues/6333 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Verify projection delivery after clearing observer quarantine with a lost subscription | https://github.com/Cratis/Chronicle/issues/6332 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Bound the projection subscription check per namespace pass and space out reconciles after a silo departure | https://github.com/Cratis/Chronicle/issues/6331 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Compare composite keys structurally in the MongoDB replay cache and the in-memory sink lookups | https://github.com/Cratis/Chronicle/issues/6330 | None | [woksin](https://github.com/woksin) | None | None | None |
-| MongoDB sink: composite key lookups and child removals build their filter from the raw value, not the stored shape | https://github.com/Cratis/Chronicle/issues/6329 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Determine when a child-to-parent lookup can be avoided or indexed without changing projection results | https://github.com/Cratis/Chronicle/issues/6328 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 4:07:47 | None |
-| Carry the kernel's delivery trace context to the reactor and reducer handler | https://github.com/Cratis/Chronicle/issues/6327 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Investigate whether client-granted delivery credits would prevent observer timeouts | https://github.com/Cratis/Chronicle/issues/6326 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Allow operators to set the subscriber timeout for one observer | https://github.com/Cratis/Chronicle/issues/6325 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Give each kernel stop stage its own budget and close client ingress within a bound before the drain | https://github.com/Cratis/Chronicle/issues/6324 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Preserve in-flight observer partitions across SQL state reloads | https://github.com/Cratis/Chronicle/issues/6323 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Retry the observer last-seen stamp when no state record matches | https://github.com/Cratis/Chronicle/issues/6322 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 11:46:07 | None |
-| Name the job type, observer, event store and namespace on the log lines an observer writes about its jobs | https://github.com/Cratis/Chronicle/issues/6321 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:51:37 | None |
-| Prune old crash dumps at kernel startup | https://github.com/Cratis/Chronicle/issues/6320 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Apply the per-call byte bound on catch-up, replay and recovery delivery to clients that did not declare page delivery | https://github.com/Cratis/Chronicle/issues/6319 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Make a kernel stop name what spent its budget, and reproduce the stop with connected clients | https://github.com/Cratis/Chronicle/issues/6318 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Preview unseen observers that meet the removal age before a sweep | https://github.com/Cratis/Chronicle/issues/6317 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Report what a renamed reactor or reducer will replay before it registers, from a declared former identifier | https://github.com/Cratis/Chronicle/issues/6316 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Stop counting a subscriber call as pending when its caller is cancelled, and observe the abandoned call | https://github.com/Cratis/Chronicle/issues/6315 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 3:15:23 | None |
-| Name the oldest pending subscriber call in the kernel log and the timeout failure, never in health output or as a metric tag | https://github.com/Cratis/Chronicle/issues/6314 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 1:31:41 | None |
-| Separate waiting on a client or webhook from kernel work in the overload signal | https://github.com/Cratis/Chronicle/issues/6313 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Hold a storage gate slot per attempt instead of across retries, and measure the gate | https://github.com/Cratis/Chronicle/issues/6312 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 22:45:09 | None |
-| Decide time limits for read-only MongoDB queries and the pool gate from a measured baseline, behind a switch | https://github.com/Cratis/Chronicle/issues/6311 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Measure observer cursor writes and their durability before deciding whether to batch them further | https://github.com/Cratis/Chronicle/issues/6310 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Name every kernel MongoDB client and measure commands, pool wait and slow commands by calling grain type | https://github.com/Cratis/Chronicle/issues/6309 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Report observer metrics per event store, namespace and type so they stay attributable above the series limit | https://github.com/Cratis/Chronicle/issues/6308 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Record subscriber-call duration by event store, observer type and outcome, and warn on slow calls by observer | https://github.com/Cratis/Chronicle/issues/6307 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Write only the changed fields of observer state, without changing when it is written | https://github.com/Cratis/Chronicle/issues/6306 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Sweep idle projection pipelines even when a silo binds no new pipelines | https://github.com/Cratis/Chronicle/issues/6305 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 16:38:57 | None |
-| Measure, pin the ordering of, then remove the blocking waits when a projection resolves a join | https://github.com/Cratis/Chronicle/issues/6304 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Report start-up phase durations and the running version as metrics | https://github.com/Cratis/Chronicle/issues/6303 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 13:39:47 | None |
-| Measure the growth of stored registration intents and decide whether applied ones may be pruned | https://github.com/Cratis/Chronicle/issues/6302 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Count and bound the appended-event sc
+| Ex
