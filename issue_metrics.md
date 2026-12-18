@@ -2,63 +2,97 @@
 
 | Metric | Average | Median | 90th percentile |
 | --- | --- | --- | ---: |
-| Time to first response | 2 days, 16:57:25 | 12:46:43 | 9 days, 7:19:37 |
-| Time to close | 4 days, 1:30:41 | 1 day, 9:43:14 | 12 days, 9:43:39 |
+| Time to first response | 2 days, 18:27:28 | 14:57:16 | 9 days, 7:36:59 |
+| Time to close | 3 days, 17:50:41 | 1 day, 3:10:44 | 12 days, 5:43:28 |
 | Time to answer | None | None | None |
 
 | Metric | Count |
 | --- | ---: |
-| Number of items that remain open | 322 |
-| Number of items closed | 678 |
+| Number of items that remain open | 323 |
+| Number of items closed | 677 |
 | Total number of items created | 1000 |
 
 | Title | URL | Assignee | Author | Time to first response | Time to close | Time to answer |
 | --- | --- | --- | --- | --- | --- | --- |
+| Generation backfill reactor starts a second scan while one is running for the same event type | https://github.com/Cratis/Chronicle/issues/6947 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Event type id aliases: read history stored under an earlier event type id | https://github.com/Cratis/Chronicle/issues/6946 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Telemetry docs: OTLP opt-out wording, duplicate event source id key, Aspire OTLP wiring | https://github.com/Cratis/Chronicle/issues/6944 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Let operators re-run the event type generation backfill for skipped events | https://github.com/Cratis/Chronicle/issues/6943 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Event store subscription reconcile is O(N²) per client batch and sequential on activation | https://github.com/Cratis/Chronicle/issues/6941 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Event store subscriptions discovery reminder runs only after a failed discovery | https://github.com/Cratis/Chronicle/issues/6939 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Legacy WaitUntilSubscribed reconciles on every 10 ms poll without backoff | https://github.com/Cratis/Chronicle/issues/6942 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Event store subscription removal deletes the row before unsubscribing its observers | https://github.com/Cratis/Chronicle/issues/6940 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Failed partitions recorded under an inbox are retried against the event log after a sequence move | https://github.com/Cratis/Chronicle/issues/6938 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Legacy unit-of-work staging reorders events across event sources | https://github.com/Cratis/Chronicle/issues/6936 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Verify projections moving from their own inbox to the event log always rebuild | https://github.com/Cratis/Chronicle/issues/6935 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Reject or clean up event-store subscriptions from a store to itself | https://github.com/Cratis/Chronicle/issues/6934 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Capture pending-cycle event types: tolerate a malformed entry and pin the tombstone flag | https://github.com/Cratis/Chronicle/issues/6933 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Scheduled events lose their named tags and named event source in the .NET client | https://github.com/Cratis/Chronicle/issues/6932 | None | [woksin](https://github.com/woksin) | None | None | None |
+| A branch merge can still be left partly applied after a later-batch refusal, a crash or a duplicate activation | https://github.com/Cratis/Chronicle/issues/6931 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Check TryAddGenerations against content stored for unregistered generations before #6854 | https://github.com/Cratis/Chronicle/issues/6929 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Check whether ReadModelReactorDispatcher can deadlock when re-entered at MaxPendingInvocations | https://github.com/Cratis/Chronicle/issues/6928 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| A scheduled append that is already due makes its event sequence wait on itself | https://github.com/Cratis/Chronicle/issues/6925 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:29:05 | None |
+| Observers on their own event store get a new key and replay the whole log after upgrading | https://github.com/Cratis/Chronicle/issues/6926 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 14:03:57 | None |
+| Histogram responses do not tell gRPC and .NET callers that the window was clamped | https://github.com/Cratis/Chronicle/issues/6927 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Forwarding release follow-ups: per-event older-generation prefix, failure-message spec, AggregateException types, missing schema | https://github.com/Cratis/Chronicle/issues/6924 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Projection TrySetVersion: idempotent SQL result on a concurrent same-version write, and narrower refresh fallback | https://github.com/Cratis/Chronicle/issues/6923 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Unique-constraint violations report a different sequence number per storage provider | https://github.com/Cratis/Chronicle/issues/6922 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Unique constraints no longer catch the same instant written with different offsets | https://github.com/Cratis/Chronicle/issues/6921 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Let a client take back an event store subscription only if it still holds what that client sent | https://github.com/Cratis/Chronicle/issues/6920 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| MongoDB sink: cached roots and non-renamed composite ids in legacy referenced-child matching | https://github.com/Cratis/Chronicle/issues/6919 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Branch storage removal retry: a late removal can clear a newer flag, and retries stack | https://github.com/Cratis/Chronicle/issues/6918 | None | [woksin](https://github.com/woksin) | None | None | None |
+| .NET client does not subscribe to the source store for projections registered at runtime on an inbox | https://github.com/Cratis/Chronicle/issues/6916 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12:13:25 | None |
+| .NET client reads projections that observe an inbox from the event log | https://github.com/Cratis/Chronicle/issues/6915 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12:13:46 | None |
+| Event store subscription forwarding stores empty strings when a protected value cannot be released | https://github.com/Cratis/Chronicle/issues/6914 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8:10:14 | None |
+| Add graph-qualified seed and read calls to GraphScenario | https://github.com/Cratis/Chronicle/issues/6913 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Emit proto3 optional for nullable contract scalars (MutationEpoch presence) | https://github.com/Cratis/Chronicle/issues/6912 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Hold the event store subscription guarantee during a rolling upgrade by fencing off old-release writers | https://github.com/Cratis/Chronicle/issues/6911 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Projection registrants are lost when the projections manager reactivates | https://github.com/Cratis/Chronicle/issues/6910 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Effect receipt appends report EffectReceiptUnsettled on a transient MongoDB transaction error instead of retrying | https://github.com/Cratis/Chronicle/issues/6909 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A stalled observer state write wedges the observer with no recovery | https://github.com/Cratis/Chronicle/issues/6908 | None | [woksin](https://github.com/woksin) | None | None | None |
-| A multi-batch branch merge can leave the origin partly merged after a conflict | https://github.com/Cratis/Chronicle/issues/6907 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Observers that name their own event store with [EventStore] are bound to an inbox nothing writes | https://github.com/Cratis/Chronicle/issues/6905 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| KeyValueEquality treats distinct string keys holding equivalent JSON text as the same key | https://github.com/Cratis/Chronicle/issues/6904 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| A multi-batch branch merge can leave the origin partly merged after a conflict | https://github.com/Cratis/Chronicle/issues/6907 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 16:00:55 | None |
+| Observers that name their own event store with [EventStore] are bound to an inbox nothing writes | https://github.com/Cratis/Chronicle/issues/6905 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:38:02 | None |
+| KeyValueEquality treats distinct string keys holding equivalent JSON text as the same key | https://github.com/Cratis/Chronicle/issues/6904 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 13:57:10 | None |
 | Closing an observer lane can drop dequeued live events without a discard notice | https://github.com/Cratis/Chronicle/issues/6903 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Branch merge fence: remaining windows where an acknowledged append can be lost | https://github.com/Cratis/Chronicle/issues/6902 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Additive event schema changes reject nullable fields encoded with a format marker | https://github.com/Cratis/Chronicle/issues/6901 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A negative shutdown drain timeout can cut the host shutdown reserve | https://github.com/Cratis/Chronicle/issues/6900 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Model-bound C# export emits invalid code for set-once event source IDs | https://github.com/Cratis/Chronicle/issues/6899 | None | [woksin](https://github.com/woksin) | None | None | None |
-| SQL child changes treat distinct string identifiers as the same composite key | https://github.com/Cratis/Chronicle/issues/6898 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| SQL child changes treat distinct string identifiers as the same composite key | https://github.com/Cratis/Chronicle/issues/6898 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:47:12 | None |
 | Projection C# export emits unusable fluent code for arithmetic factors | https://github.com/Cratis/Chronicle/issues/6897 | None | [woksin](https://github.com/woksin) | None | None | None |
 | WaitForJobsToDrainSuccessfully times out on retained successful jobs | https://github.com/Cratis/Chronicle/issues/6896 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Use the active pipeline for rehearsal replay after an idle sweep | https://github.com/Cratis/Chronicle/issues/6895 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Distinct MongoDB read-model indexes can receive the same managed name | https://github.com/Cratis/Chronicle/issues/6894 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Distinct MongoDB read-model indexes can receive the same managed name | https://github.com/Cratis/Chronicle/issues/6894 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 4:52:56 | None |
 | Kotlin contracts 19.222.0 removes existing JVM connection-options signatures | https://github.com/Cratis/Chronicle/issues/6893 | None | [woksin](https://github.com/woksin) | None | 0:44:22 | None |
-| A schema update can leave an already-appended capture pending indefinitely | https://github.com/Cratis/Chronicle/issues/6892 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Projection version-only registrations are lost when the manager reactivates | https://github.com/Cratis/Chronicle/issues/6891 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 16:52:13 | None |
 | A running constraint reindex can absorb a newer definition it has not indexed | https://github.com/Cratis/Chronicle/issues/6890 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Projection version-only registrations are lost when the manager reactivates | https://github.com/Cratis/Chronicle/issues/6891 | None | [woksin](https://github.com/woksin) | None | None | None |
-| MongoDB namespace cache can retain storage for a disposed database handle | https://github.com/Cratis/Chronicle/issues/6889 | None | [woksin](https://github.com/woksin) | None | None | None |
-| A null literal in a projection template compiles into an invalid mapping | https://github.com/Cratis/Chronicle/issues/6888 | None | [woksin](https://github.com/woksin) | None | None | None |
-| MongoDB client manager accepts a custom factory that fails on first use | https://github.com/Cratis/Chronicle/issues/6887 | None | [woksin](https://github.com/woksin) | None | None | None |
-| A metadata-only projection registration can cancel a queued structural replay | https://github.com/Cratis/Chronicle/issues/6886 | None | [woksin](https://github.com/woksin) | None | None | None |
+| A schema update can leave an already-appended capture pending indefinitely | https://github.com/Cratis/Chronicle/issues/6892 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 21:33:39 | None |
+| MongoDB namespace cache can retain storage for a disposed database handle | https://github.com/Cratis/Chronicle/issues/6889 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 21:35:57 | None |
+| A null literal in a projection template compiles into an invalid mapping | https://github.com/Cratis/Chronicle/issues/6888 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 5:10:49 | None |
+| MongoDB client manager accepts a custom factory that fails on first use | https://github.com/Cratis/Chronicle/issues/6887 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 5:29:46 | None |
+| A metadata-only projection registration can cancel a queued structural replay | https://github.com/Cratis/Chronicle/issues/6886 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 17:13:35 | None |
 | Shape footprint benchmark counts assigned observer subscriptions as ready | https://github.com/Cratis/Chronicle/issues/6885 | None | [woksin](https://github.com/woksin) | None | None | None |
 | SQLite event time bounds can be one millisecond late before the Unix epoch | https://github.com/Cratis/Chronicle/issues/6884 | None | [woksin](https://github.com/woksin) | None | None | None |
-| SQL schema verification ignores the cancellation token set by the command runner | https://github.com/Cratis/Chronicle/issues/6883 | None | [woksin](https://github.com/woksin) | None | None | None |
-| MongoDB projections miss legacy referenced children with a composite identifier named id | https://github.com/Cratis/Chronicle/issues/6882 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| SQL schema verification ignores the cancellation token set by the command runner | https://github.com/Cratis/Chronicle/issues/6883 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 21:59:58 | None |
+| MongoDB projections miss legacy referenced children with a composite identifier named id | https://github.com/Cratis/Chronicle/issues/6882 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 17:18:38 | None |
 | Bounded occurrence snapshots can omit a row that finishes during the read | https://github.com/Cratis/Chronicle/issues/6881 | None | [woksin](https://github.com/woksin) | None | None | None |
-| A branch merge can report success while source storage cleanup is incomplete | https://github.com/Cratis/Chronicle/issues/6880 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| A multi-batch branch merge checks each origin source only in its first batch | https://github.com/Cratis/Chronicle/issues/6879 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| A branch merge can report success while source storage cleanup is incomplete | https://github.com/Cratis/Chronicle/issues/6880 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 17:20:24 | None |
+| A multi-batch branch merge checks each origin source only in its first batch | https://github.com/Cratis/Chronicle/issues/6879 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 11:26:34 | None |
 | Merging a writable branch can lose an acknowledged source event | https://github.com/Cratis/Chronicle/issues/6878 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:58:59 | None |
 | Shape benchmark dispatches namespace creation before its store is ready | https://github.com/Cratis/Chronicle/issues/6876 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Workbench enables Append despite unrelated editor validation errors | https://github.com/Cratis/Chronicle/issues/6877 | None | [woksin](https://github.com/woksin) | None | None | None |
-| gRPC captures decode present protobuf wrapper defaults as null | https://github.com/Cratis/Chronicle/issues/6875 | None | [woksin](https://github.com/woksin) | None | None | None |
-| An atomically committed scheduled append can be left without a wake-up | https://github.com/Cratis/Chronicle/issues/6873 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| A persisted held-back range can rewind an observer past fast-forward after restart | https://github.com/Cratis/Chronicle/issues/6871 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Discard can report branch cleanup complete after the background removal fails | https://github.com/Cratis/Chronicle/issues/6872 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| gRPC captures decode present protobuf wrapper defaults as null | https://github.com/Cratis/Chronicle/issues/6875 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 5:43:55 | None |
 | MongoDB historical reads fail when an event type is no longer registered | https://github.com/Cratis/Chronicle/issues/6874 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:14:28 | None |
+| Discard can report branch cleanup complete after the background removal fails | https://github.com/Cratis/Chronicle/issues/6872 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 17:36:07 | None |
+| A persisted held-back range can rewind an observer past fast-forward after restart | https://github.com/Cratis/Chronicle/issues/6871 | None | [woksin](https://github.com/woksin) | None | None | None |
+| An atomically committed scheduled append can be left without a wake-up | https://github.com/Cratis/Chronicle/issues/6873 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 11:42:20 | None |
 | Shadow claims report ExclusionViolated and DerivedSetWithoutClaim after a silo leaves the cluster | https://github.com/Cratis/Chronicle/issues/6869 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A heavy or crashing rehearsal shares the kernel process with Production | https://github.com/Cratis/Chronicle/issues/6868 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Rehearsal read models read through to the origin, with no option to start empty | https://github.com/Cratis/Chronicle/issues/6867 | None | [woksin](https://github.com/woksin) | None | None | None |
 | After a silo loss, an Active subscribed reactor on the survivor gets the next event after ~78 s, or not at all | https://github.com/Cratis/Chronicle/issues/6866 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Key store failures are hidden in protected value release and the compliance audit probe | https://github.com/Cratis/Chronicle/issues/6865 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 11:10:04 | None |
 | The Releases ignore pattern also ignores source folders named Releases | https://github.com/Cratis/Chronicle/issues/6863 | None | [woksin](https://github.com/woksin) | None | 8:29:25 | None |
-| Surviving kernel reports ClientIsNotConnected for a reconnected client during silo-loss failover | https://github.com/Cratis/Chronicle/issues/6862 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Surviving kernel reports ClientIsNotConnected for a reconnected client during silo-loss failover | https://github.com/Cratis/Chronicle/issues/6862 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 16:31:05 | None |
 | Some clients do not reconnect to the surviving kernel after their kernel stops in a two-kernel cluster | https://github.com/Cratis/Chronicle/issues/6860 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:18:50 | None |
 | Pending definition-change replay is lost on a crash between the definition write and the deferred replay turn | https://github.com/Cratis/Chronicle/issues/6858 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Accept a required property with a default added to an existing event generation | https://github.com/Cratis/Chronicle/issues/6857 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -70,7 +104,7 @@
 | MongoDB sink fails a reducer partition on a read model schema with a JSON pointer $ref | https://github.com/Cratis/Chronicle/issues/6849 | [woksin](https://github.com/woksin) | [einari](https://github.com/einari) | 0:55:20 | 9:36:07 | None |
 | Federation enrollment retry: fixed reissue deadline instead of restarting the grace | https://github.com/Cratis/Chronicle/issues/6847 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:46:26 | None |
 | Federation certificates: persist predecessor lineage instead of ordering same-second issues by serial | https://github.com/Cratis/Chronicle/issues/6846 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:46:27 | None |
-| Federation enrollment retry: stage the pending key cluster-wide, clear by StagingId | https://github.com/Cratis/Chronicle/issues/6845 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Federation enrollment retry: stage the pending key cluster-wide, clear by StagingId | https://github.com/Cratis/Chronicle/issues/6845 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 5:22:38 | None |
 | Forward an event store subscription batch with one idempotent batch append | https://github.com/Cratis/Chronicle/issues/6844 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:32:42 | None |
 | Workbench: adopt paged failed-partition summaries in list views | https://github.com/Cratis/Chronicle/issues/6843 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12:41:49 | None |
 | FastForward releases catch-up holds before the catch-up workers have drained | https://github.com/Cratis/Chronicle/issues/6842 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 15:14:48 | None |
@@ -80,7 +114,7 @@
 | Event store subscription forwards into the target inbox without an idempotency key, so a redelivery duplicates the event | https://github.com/Cratis/Chronicle/issues/6835 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:40:54 | None |
 | MongoDB buffered bulk writes report a watermark-rejected write as applied | https://github.com/Cratis/Chronicle/issues/6834 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5:10:53 | None |
 | Do not cache rejected immediate MongoDB projection writes | https://github.com/Cratis/Chronicle/issues/6833 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5:10:53 | None |
-| Discard a rehearsal: remove its event store, read models and catalog entry through the API | https://github.com/Cratis/Chronicle/issues/6826 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Discard a rehearsal: remove its event store, read models and catalog entry through the API | https://github.com/Cratis/Chronicle/issues/6826 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 16:43:15 | None |
 | SQL Server clustering: recreating a removed namespace intermittently fails with NamespaceClosing | https://github.com/Cratis/Chronicle/issues/6823 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 22:12:07 | None |
 | Projections: explicit no-backfill update-only path for payload-keyed handlers | https://github.com/Cratis/Chronicle/issues/6821 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7:06:00 | None |
 | Read-model registration checks provenance once per read model instead of once per database, and times out on large event stores | https://github.com/Cratis/Chronicle/issues/6820 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4:31:19 | None |
@@ -262,40 +296,3 @@
 | Cache definition lookups and parsed schemas by revision on occurrence ingress | https://github.com/Cratis/Chronicle/issues/6498 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Remove the redundant page read after a materialized read-model change notification | https://github.com/Cratis/Chronicle/issues/6497 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Add a durable source-event identity to event store subscription appends | https://github.com/Cratis/Chronicle/issues/6496 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12 days, 4:21:51 | None |
-| Enforce a server budget on the event-log histogram aggregation | https://github.com/Cratis/Chronicle/issues/6495 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 11 days, 3:27:17 | None |
-| Cap resident pattern-miner scopes and entries | https://github.com/Cratis/Chronicle/issues/6494 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 10 days, 23:56:31 | None |
-| Observe materialized read-model reactors through a change feed instead of whole-collection snapshots | https://github.com/Cratis/Chronicle/issues/6493 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Bound API capture response and snapshot size and skip unchanged snapshot rewrites | https://github.com/Cratis/Chronicle/issues/6492 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 10 days, 23:56:41 | None |
-| Bound read-model reactor dispatch concurrency and keep per-key order | https://github.com/Cratis/Chronicle/issues/6491 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12 days, 3:24:42 | None |
-| Bound the ambiguous import retry scan that runs inside the exclusive sequence turn | https://github.com/Cratis/Chronicle/issues/6490 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12 days, 23:06:25 | None |
-| Index leased occurrences by owner so a disconnect does not fan out unindexed updates | https://github.com/Cratis/Chronicle/issues/6489 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 14:51:45 | None |
-| Filter and bound quarantine candidates in storage for occurrence claims | https://github.com/Cratis/Chronicle/issues/6488 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5 days, 5:25:39 | None |
-| Run Neo4j replay sweeps and initial reset in bounded batches with retry-safe finalization | https://github.com/Cratis/Chronicle/issues/6487 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Surface a failed reindex job admission and keep the upgrade patch pending | https://github.com/Cratis/Chronicle/issues/6486 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4 days, 21:56:01 | None |
-| Keep the last good CA bundle and retry failed loads in cluster TLS peer validation | https://github.com/Cratis/Chronicle/issues/6485 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4 days, 23:25:39 | None |
-| Bound event seeding tracking state and use a counted identity index | https://github.com/Cratis/Chronicle/issues/6484 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Store capture state per key or in bounded chunks instead of one rewritten snapshot | https://github.com/Cratis/Chronicle/issues/6483 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Do not advance the capture observation when the delta append fails | https://github.com/Cratis/Chronicle/issues/6482 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4 days, 21:56:19 | None |
-| Retire obsolete MongoDB clients when OIDC request scopes or credentials change | https://github.com/Cratis/Chronicle/issues/6481 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5 days, 5:10:53 | None |
-| Production stability round 3: findings from the remaining areas | https://github.com/Cratis/Chronicle/issues/6480 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Avoid synchronous waits on uncached storage connection resolution | https://github.com/Cratis/Chronicle/issues/6477 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 2:49:38 | None |
-| Investigate bounded writes on the guarded gRPC response stream | https://github.com/Cratis/Chronicle/issues/6476 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Count undrained delivery-fence releases and investigate overlapping redelivery | https://github.com/Cratis/Chronicle/issues/6475 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Reduce history-container allocations in public event conversion | https://github.com/Cratis/Chronicle/issues/6474 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12 days, 17:30:14 | None |
-| Measure and differentiate the kernel gRPC message budgets | https://github.com/Cratis/Chronicle/issues/6473 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Measure aggregate admitted observer job state across concurrent jobs | https://github.com/Cratis/Chronicle/issues/6472 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Page and project failed-partition reads for list views | https://github.com/Cratis/Chronicle/issues/6471 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12 days, 19:29:05 | None |
-| Investigate the MongoDB observer-state document size limit | https://github.com/Cratis/Chronicle/issues/6470 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Measure and bound optional MongoDB changeset history | https://github.com/Cratis/Chronicle/issues/6469 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Investigate retention for MongoDB operational history and receipts | https://github.com/Cratis/Chronicle/issues/6468 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Measure per-partition observer reminder footprint | https://github.com/Cratis/Chronicle/issues/6467 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Expire MongoDB materialization binding initialization when its database is recreated | https://github.com/Cratis/Chronicle/issues/6466 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12 days, 16:29:55 | None |
-| Bound the concurrency of per-namespace subscription setup when a namespace is added | https://github.com/Cratis/Chronicle/issues/6465 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 17:09:14 | None |
-| Make unique constraint index creation single-flight and bound retry after a denial | https://github.com/Cratis/Chronicle/issues/6464 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 7:09:55 | None |
-| Measure and bound replayable body buffering for OAuth webhooks | https://github.com/Cratis/Chronicle/issues/6463 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Measure repeated webhook OAuth validation and back off failed acquisitions | https://github.com/Cratis/Chronicle/issues/6462 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Measure SQL index candidates for correlation search and per-type tails | https://github.com/Cratis/Chronicle/issues/6461 | None | [woksin](https://github.com/woksin) | None | None | None |
-| SQL failed partitions: save in chunks instead of one lookup and upsert per row | https://github.com/Cratis/Chronicle/issues/6460 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8 days, 16:28:59 | None |
-| Index SQL reminder range and grain reads, and measure startup hash repair | https://github.com/Cratis/Chronicle/issues/6459 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 8 days, 16:29:02 | None |
-| Distinguish a missing event generation from fallback schema resolution | https://github.com/Cratis/Chronicle/issues/6458 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12 days, 19:30:27 | None |
-| Investigate repeated MongoDB app
