@@ -3,17 +3,20 @@
 | Metric | Average | Median | 90th percentile |
 | --- | --- | --- | ---: |
 | Time to first response | 3 days, 13:19:40 | 8:17:18 | 7 days, 11:56:59 |
-| Time to close | 2 days, 18:15:54 | 23:51:06 | 7 days, 12:37:20 |
+| Time to close | 2 days, 18:48:48 | 1 day, 0:17:25 | 7 days, 8:15:04 |
 | Time to answer | None | None | None |
 
 | Metric | Count |
 | --- | ---: |
-| Number of items that remain open | 422 |
-| Number of items closed | 578 |
+| Number of items that remain open | 406 |
+| Number of items closed | 594 |
 | Total number of items created | 1000 |
 
 | Title | URL | Assignee | Author | Time to first response | Time to close | Time to answer |
 | --- | --- | --- | --- | --- | --- | --- |
+| Replaying an application projection over HTTP or from the Workbench is refused as kernel-owned | https://github.com/Cratis/Chronicle/issues/7427 | None | [woksin](https://github.com/woksin) | None | None | None |
+| External service sinks: what is missing to keep an external HTTP service in step with read models | https://github.com/Cratis/Chronicle/issues/7423 | None | [einari](https://github.com/einari) | None | 3:10:06 | None |
+| A finished projection replay is abandoned when a server has not loaded the projection, and events can be counted twice | https://github.com/Cratis/Chronicle/issues/7422 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A read model moved to another sink during a replay is not rebuilt in the new sink | https://github.com/Cratis/Chronicle/issues/7421 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Removing a projection leaves the children waiting for their parent in storage | https://github.com/Cratis/Chronicle/issues/7420 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A waiting child can be removed when parked or readmitted because a different event was redacted | https://github.com/Cratis/Chronicle/issues/7419 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -22,13 +25,13 @@
 | Replayed events can be written to the wrong place when a read model changes during the replay | https://github.com/Cratis/Chronicle/issues/7416 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Read models with dates in an external service fail when the state is compared with what the service holds | https://github.com/Cratis/Chronicle/issues/7415 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Requests answer 500 when the internal OAuth authority is turned off and no external authority is set | https://github.com/Cratis/Chronicle/issues/7414 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| A new webhook using OAuth with a scope recommends a replay | https://github.com/Cratis/Chronicle/issues/7413 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| A partition's events can be delivered twice when its retry finishes while a catch-up is starting | https://github.com/Cratis/Chronicle/issues/7412 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Changing the kind of authorization on a registered webhook is ignored or fails | https://github.com/Cratis/Chronicle/issues/7411 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| A new webhook using OAuth with a scope recommends a replay | https://github.com/Cratis/Chronicle/issues/7413 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 23:42:20 | None |
+| A partition's events can be delivered twice when its retry finishes while a catch-up is starting | https://github.com/Cratis/Chronicle/issues/7412 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:04:37 | None |
+| Changing the kind of authorization on a registered webhook is ignored or fails | https://github.com/Cratis/Chronicle/issues/7411 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:10:47 | None |
 | Registering an existing webhook again silently ignores changes to IsActive, IsReplayable, Owner and event sequence | https://github.com/Cratis/Chronicle/issues/7410 | None | [woksin](https://github.com/woksin) | None | None | None |
-| A partition can stay marked as replaying when a queued replay fails to start | https://github.com/Cratis/Chronicle/issues/7409 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| One failed partition can stop an observer from getting its live subscription back after a server stops | https://github.com/Cratis/Chronicle/issues/7408 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| A webhook with a secret looks changed at every registration | https://github.com/Cratis/Chronicle/issues/7407 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| A partition can stay marked as replaying when a queued replay fails to start | https://github.com/Cratis/Chronicle/issues/7409 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:30:48 | None |
+| One failed partition can stop an observer from getting its live subscription back after a server stops | https://github.com/Cratis/Chronicle/issues/7408 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:52:02 | None |
+| A webhook with a secret looks changed at every registration | https://github.com/Cratis/Chronicle/issues/7407 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:54:33 | None |
 | Projections store an empty date when the event and the read model use different date or time types | https://github.com/Cratis/Chronicle/issues/7405 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | SQL read models cannot store a protected property that is not text | https://github.com/Cratis/Chronicle/issues/7404 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A whole reducer replay across two servers can store read models without their earlier events | https://github.com/Cratis/Chronicle/issues/7402 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -42,7 +45,7 @@
 | Observers of an in-memory read model stop receiving updates when its schema or index changes | https://github.com/Cratis/Chronicle/issues/7392 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Federation: a kernel cannot re-enroll when its installed identity can no longer be unwrapped | https://github.com/Cratis/Chronicle/issues/7391 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | The kernel takes over a minute to accept connections with many event stores | https://github.com/Cratis/Chronicle/issues/7390 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Show when a partition waits for its client instead of showing it as failed | https://github.com/Cratis/Chronicle/issues/7389 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Show when a partition waits for its client instead of showing it as failed | https://github.com/Cratis/Chronicle/issues/7389 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A server that stops while it holds a client's connection is recorded as a handler failure | https://github.com/Cratis/Chronicle/issues/7388 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A client that disconnects during catch-up, replay or retry is recorded as a failed partition | https://github.com/Cratis/Chronicle/issues/7387 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | An observer can skip a stored event when a server is killed | https://github.com/Cratis/Chronicle/issues/7386 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5:01:40 | None |
@@ -54,7 +57,7 @@
 | A webhook retry that starts after its replay bound reports an undelivered event as handled | https://github.com/Cratis/Chronicle/issues/7378 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Decide whether removing a namespace also deletes encryption keys that Chronicle keeps today | https://github.com/Cratis/Chronicle/issues/7377 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Listing parked projection futures in memory misses one future in Debug on Linux | https://github.com/Cratis/Chronicle/issues/7375 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| The Kernel refuses valid tokens over HTTP with Arc 25.91.1 or later | https://github.com/Cratis/Chronicle/issues/7374 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| The Kernel refuses valid tokens over HTTP with Arc 25.91.1 or later | https://github.com/Cratis/Chronicle/issues/7374 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 16:22:38 | None |
 | Changing a user's password in the Workbench always fails because the current password is never sent | https://github.com/Cratis/Chronicle/issues/7373 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2:07:59 | None |
 | Kernel, .NET client, Workbench and docs: External services as read model and reducer storage | https://github.com/Cratis/Chronicle/issues/7372 | None | [einari](https://github.com/einari) | None | 20:19:29 | None |
 | Epic: External services as read model and reducer storage (HTTP and gRPC sinks) | https://github.com/Cratis/Chronicle/issues/7371 | None | [einari](https://github.com/einari) | None | None | None |
@@ -74,7 +77,7 @@
 | An event can be lost when the client reconnects while a recovered partition waits for its catch-up | https://github.com/Cratis/Chronicle/issues/7352 | None | [woksin](https://github.com/woksin) | None | None | None |
 | An event can be skipped for good when a catch-up step stops before it has read everything | https://github.com/Cratis/Chronicle/issues/7351 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 22:51:23 | None |
 | An event skipped by a catch-up can be lost when the observer is started again before the catch-up ends | https://github.com/Cratis/Chronicle/issues/7349 | None | [woksin](https://github.com/woksin) | None | None | None |
-| A server that joins during a replay can write replayed events to the live read model, where they are lost | https://github.com/Cratis/Chronicle/issues/7348 | None | [woksin](https://github.com/woksin) | None | None | None |
+| A server that joins during a replay can write replayed events to the live read model, where they are lost | https://github.com/Cratis/Chronicle/issues/7348 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Changing a graph read model's definition can lose or keep the wrong nodes and edges | https://github.com/Cratis/Chronicle/issues/7347 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A reducer can lose an event when an earlier queued write of the same event source fails | https://github.com/Cratis/Chronicle/issues/7346 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Changing a read model's schema or index during a reducer replay can lose writes still waiting in memory | https://github.com/Cratis/Chronicle/issues/7345 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -111,9 +114,9 @@
 | With Skip, an import can leave out valid events when it counts a stored chunk that was checked for another event sequence | https://github.com/Cratis/Chronicle/issues/7311 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Replay of a whole reducer saves its position before the queued writes are stored | https://github.com/Cratis/Chronicle/issues/7309 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Asking for read model instances from zero events reads the whole event log on MongoDB | https://github.com/Cratis/Chronicle/issues/7308 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:48:50 | None |
+| MongoDB: an incomplete replay can be published as completed when its last write fails and the end is repeated | https://github.com/Cratis/Chronicle/issues/7306 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Clearing failed partitions by hand can deliver a healthy event twice | https://github.com/Cratis/Chronicle/issues/7307 | None | [woksin](https://github.com/woksin) | None | None | None |
 | MongoDB: publishing a replay can fail and leave an empty read model if another server creates its indexes at that moment | https://github.com/Cratis/Chronicle/issues/7305 | None | [woksin](https://github.com/woksin) | None | None | None |
-| MongoDB: an incomplete replay can be published as completed when its last write fails and the end is repeated | https://github.com/Cratis/Chronicle/issues/7306 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A projection silently stops applying a mapping after one event fails in it | https://github.com/Cratis/Chronicle/issues/7303 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 12:05:32 | None |
 | A replay that moves a reducer's read model can write to the old sink and lose events in the new one | https://github.com/Cratis/Chronicle/issues/7302 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Strongly consistent reads keep using the old read model definition after it changes | https://github.com/Cratis/Chronicle/issues/7301 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -166,19 +169,19 @@
 | A property added to a read model and mapped only by name does not recommend a rebuild | https://github.com/Cratis/Chronicle/issues/7249 | None | [einari](https://github.com/einari) | None | None | None |
 | A server stop between two writes can lose a failed partition when write coalescing is off | https://github.com/Cratis/Chronicle/issues/7242 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Observer-wide catch-up and replay can skip an event whose type is registered while they run | https://github.com/Cratis/Chronicle/issues/7239 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Live delivery passes events when a subscriber answers with an unknown state | https://github.com/Cratis/Chronicle/issues/7240 | None | [woksin](https://github.com/woksin) | None | None | None |
+| Live delivery passes events when a subscriber answers with an unknown state | https://github.com/Cratis/Chronicle/issues/7240 | None | [woksin](https://github.com/woksin) | None | 4 days, 14:05:34 | None |
 | A cancelled copy of an event source's events can be reported as succeeded with events missing | https://github.com/Cratis/Chronicle/issues/7238 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 11:08:21 | None |
 | Reducer state is stored from an answer the kernel refused | https://github.com/Cratis/Chronicle/issues/7237 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Observers are never asked to replay when the server stops right after an event is redacted | https://github.com/Cratis/Chronicle/issues/7236 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A late report from a replaced partition catch-up can release the current one's hold | https://github.com/Cratis/Chronicle/issues/7235 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Handled event count stays too high when the server crashes as a partition replay starts | https://github.com/Cratis/Chronicle/issues/7234 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A restart can record a partition as failed although its catch-up was done | https://github.com/Cratis/Chronicle/issues/7233 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| The in-memory sink keeps marked values of earlier children in plain text | https://github.com/Cratis/Chronicle/issues/7232 | None | [woksin](https://github.com/woksin) | None | None | None |
+| The in-memory sink keeps marked values of earlier children in plain text | https://github.com/Cratis/Chronicle/issues/7232 | None | [woksin](https://github.com/woksin) | None | 4 days, 11:58:49 | None |
 | Show on the Workbench Jobs page why a job step waits or failed | https://github.com/Cratis/Chronicle/issues/7231 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Continue a waiting replay from its checkpoint after a server restart | https://github.com/Cratis/Chronicle/issues/7230 | None | [woksin](https://github.com/woksin) | None | None | None |
 | SQL storage always stores projection changesets, even when changeset storage is off | https://github.com/Cratis/Chronicle/issues/7229 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 15:21:27 | None |
 | Completed import records are kept without a limit | https://github.com/Cratis/Chronicle/issues/7228 | None | [woksin](https://github.com/woksin) | None | None | None |
-| A late report from an older partition replay can clear a reducer failure that a later replay left | https://github.com/Cratis/Chronicle/issues/7227 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| A late report from an older partition replay can clear a reducer failure that a later replay left | https://github.com/Cratis/Chronicle/issues/7227 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4 days, 19:46:26 | None |
 | Import retention never runs because its sweep is not registered with the silo | https://github.com/Cratis/Chronicle/issues/7226 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 15:41:08 | None |
 | Federation: revoke a subject's personal data in every federated store that received it | https://github.com/Cratis/Chronicle/issues/7222 | None | [einari](https://github.com/einari) | None | None | None |
 | Federation: let a link carry personal data when its grant explicitly allows it | https://github.com/Cratis/Chronicle/issues/7221 | None | [einari](https://github.com/einari) | None | 3:21:11 | None |
@@ -201,7 +204,7 @@
 | A catch-up job's completion report is not retried, so an observer can stay behind until its watchdog runs | https://github.com/Cratis/Chronicle/issues/7202 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A projection event may be applied twice when a pending future fails to save after the event's own change | https://github.com/Cratis/Chronicle/issues/7200 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | An event can be delivered twice when the live-start queue spills to catch-up while a partition is failed | https://github.com/Cratis/Chronicle/issues/7199 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 17:57:33 | None |
-| Retrying a failed partition clears the failure when the client reports no handled event | https://github.com/Cratis/Chronicle/issues/7198 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Retrying a failed partition clears the failure when the client reports no handled event | https://github.com/Cratis/Chronicle/issues/7198 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5 days, 14:37:13 | None |
 | A crash can lose live projection writes on MongoDB while a catch-up's bulk window is still open | https://github.com/Cratis/Chronicle/issues/7197 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | PostgreSQL read models store DateTime keys in the session's local time, so two instants can share a key | https://github.com/Cratis/Chronicle/issues/7196 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 22:35:25 | None |
 | A batch without handled events resets the checkpoint of a partition catch-up, so a resumed step delivers events twice | https://github.com/Cratis/Chronicle/issues/7194 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:35:27 | None |
@@ -233,7 +236,7 @@
 | The kernel ignores the address in signal-specific OTLP endpoint variables | https://github.com/Cratis/Chronicle/issues/7163 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:16:15 | None |
 | An event store subscription whose source name differs only in casing may miss events | https://github.com/Cratis/Chronicle/issues/7162 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Children waiting from a projection's previous event sequence can be added to the rebuilt read model | https://github.com/Cratis/Chronicle/issues/7161 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Merging a pull request from a fork does not publish a release | https://github.com/Cratis/Chronicle/issues/7160 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Merging a pull request from a fork does not publish a release | https://github.com/Cratis/Chronicle/issues/7160 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5 days, 8:52:28 | None |
 | Event statistics on existing SQL stores leave out events from before the upgrade | https://github.com/Cratis/Chronicle/issues/7159 | [einari](https://github.com/einari), [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | 5:10:43 | 1 day, 4:28:21 | None |
 | A count in a join keeps the events of the earlier source when the link moves to another source | https://github.com/Cratis/Chronicle/issues/7158 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Joins on a time can update the wrong read model instance when the times differ only in seconds or fractions | https://github.com/Cratis/Chronicle/issues/7156 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5:34:00 | None |
@@ -257,7 +260,7 @@
 | A batch append that loses a deadlock on PostgreSQL or SQL Server probably reports an unknown outcome | https://github.com/Cratis/Chronicle/issues/7135 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 13:04:39 | None |
 | PostgreSQL logs duplicate keys on each protocol heartbeat and on projection registration after restart | https://github.com/Cratis/Chronicle/issues/7134 | None | [NatElkins](https://github.com/NatElkins) | None | 10:13:29 | None |
 | PostgreSQL stores null event statistics even when the observer reaches the event log tail | https://github.com/Cratis/Chronicle/issues/7133 | None | [NatElkins](https://github.com/NatElkins) | None | 10:13:29 | None |
-| Opening a pull request with run-integration starts its integration tests twice | https://github.com/Cratis/Chronicle/issues/7132 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Opening a pull request with run-integration starts its integration tests twice | https://github.com/Cratis/Chronicle/issues/7132 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5 days, 17:45:34 | None |
 | Hot Core Gate Refresh cancels an integration run that is still in progress | https://github.com/Cratis/Chronicle/issues/7131 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3 days, 13:41:17 | None |
 | Appending events with scheduled appends probably fails on PostgreSQL and SQL Server | https://github.com/Cratis/Chronicle/issues/7128 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5:52:21 | None |
 | SQL specs job fails when the temporary SQLite directory cannot be deleted | https://github.com/Cratis/Chronicle/issues/7127 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:37:15 | None |
@@ -270,7 +273,7 @@
 | A second completion report from the same partition replay job is processed again | https://github.com/Cratis/Chronicle/issues/7118 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Catch-up can start after events a partition replay read past but never handled | https://github.com/Cratis/Chronicle/issues/7117 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Reconciling an event store subscription registers a source event store that does not exist yet | https://github.com/Cratis/Chronicle/issues/7116 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 18:52:16 | None |
-| Nightly benchmarks that run in a separate process fail because their observers are not discovered | https://github.com/Cratis/Chronicle/issues/7114 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Nightly benchmarks that run in a separate process fail because their observers are not discovered | https://github.com/Cratis/Chronicle/issues/7114 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5 days, 23:56:34 | None |
 | Push-based SQL live queries instead of fixed-interval polling | https://github.com/Cratis/Chronicle/issues/7112 | None | [einari](https://github.com/einari) | None | 5:10:00 | None |
 | A retry that succeeds can clear a newer failure of the same partition | https://github.com/Cratis/Chronicle/issues/7111 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 9:56:06 | None |
 | The order of required members still counts in a few nested positions of an event schema | https://github.com/Cratis/Chronicle/issues/7110 | None | [woksin](https://github.com/woksin) | None | None | None |
@@ -289,7 +292,4 @@
 | A required constraint reindex can be lost when the kernel restarts before its job is stored | https://github.com/Cratis/Chronicle/issues/7096 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A missing subscription row makes the forwarding observer move past events without forwarding them | https://github.com/Cratis/Chronicle/issues/7095 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 2:45:50 | None |
 | A second failure of a partition can make its retry skip the first failed event | https://github.com/Cratis/Chronicle/issues/7094 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 14:13:40 | None |
-| An append refused because the encryption key fence could not be read is not reported as retryable | https://github.com/Cratis/Chronicle/issues/7093 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4 days, 5:52:50 | None |
-| A partition catch-up starts without an ownership epoch when its claim can not be stored | https://github.com/Cratis/Chronicle/issues/7092 | None | [woksin](https://github.com/woksin) | None | None | None |
-| A replay interrupted while clearing its replay collection resumes without finishing the clear | https://github.com/Cratis/Chronicle/issues/7091 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| An exactly-once write that overlaps a replay promotion can overwrite the promoted value with a stale one | https://github.com/Cratis/Chronicle/issues
+| An 
