@@ -2,28 +2,29 @@
 
 | Metric | Average | Median | 90th percentile |
 | --- | --- | --- | ---: |
-| Time to first response | 3 days, 13:19:40 | 8:17:18 | 7 days, 11:56:59 |
-| Time to close | 2 days, 18:48:48 | 1 day, 0:17:25 | 7 days, 8:15:04 |
+| Time to first response | 3 days, 22:54:48 | 11:02:31 | 9 days, 9:52:17 |
+| Time to close | 2 days, 19:30:27 | 1 day, 0:17:26 | 7 days, 12:56:23 |
 | Time to answer | None | None | None |
 
 | Metric | Count |
 | --- | ---: |
-| Number of items that remain open | 406 |
-| Number of items closed | 594 |
+| Number of items that remain open | 395 |
+| Number of items closed | 605 |
 | Total number of items created | 1000 |
 
 | Title | URL | Assignee | Author | Time to first response | Time to close | Time to answer |
 | --- | --- | --- | --- | --- | --- | --- |
+| External services: encrypt credentials, a write-only secret store, drop environment secrets, and capture paging | https://github.com/Cratis/Chronicle/issues/7429 | None | [einari](https://github.com/einari) | None | None | None |
 | Replaying an application projection over HTTP or from the Workbench is refused as kernel-owned | https://github.com/Cratis/Chronicle/issues/7427 | None | [woksin](https://github.com/woksin) | None | None | None |
 | External service sinks: what is missing to keep an external HTTP service in step with read models | https://github.com/Cratis/Chronicle/issues/7423 | None | [einari](https://github.com/einari) | None | 3:10:06 | None |
 | A finished projection replay is abandoned when a server has not loaded the projection, and events can be counted twice | https://github.com/Cratis/Chronicle/issues/7422 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A read model moved to another sink during a replay is not rebuilt in the new sink | https://github.com/Cratis/Chronicle/issues/7421 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Removing a projection leaves the children waiting for their parent in storage | https://github.com/Cratis/Chronicle/issues/7420 | None | [woksin](https://github.com/woksin) | None | None | None |
-| A waiting child can be removed when parked or readmitted because a different event was redacted | https://github.com/Cratis/Chronicle/issues/7419 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| Read models with dates cannot be read back from an external service that returns them with a time zone | https://github.com/Cratis/Chronicle/issues/7418 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| A waiting child can be removed when parked or readmitted because a different event was redacted | https://github.com/Cratis/Chronicle/issues/7419 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 21:36:55 | None |
+| Read models with dates cannot be read back from an external service that returns them with a time zone | https://github.com/Cratis/Chronicle/issues/7418 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 21:49:10 | None |
 | Automatic replays after a read model moves to another sink do not start if the coordinating server stops first | https://github.com/Cratis/Chronicle/issues/7417 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Replayed events can be written to the wrong place when a read model changes during the replay | https://github.com/Cratis/Chronicle/issues/7416 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Read models with dates in an external service fail when the state is compared with what the service holds | https://github.com/Cratis/Chronicle/issues/7415 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Read models with dates in an external service fail when the state is compared with what the service holds | https://github.com/Cratis/Chronicle/issues/7415 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 22:15:13 | None |
 | Requests answer 500 when the internal OAuth authority is turned off and no external authority is set | https://github.com/Cratis/Chronicle/issues/7414 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A new webhook using OAuth with a scope recommends a replay | https://github.com/Cratis/Chronicle/issues/7413 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 23:42:20 | None |
 | A partition's events can be delivered twice when its retry finishes while a catch-up is starting | https://github.com/Cratis/Chronicle/issues/7412 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:04:37 | None |
@@ -32,7 +33,7 @@
 | A partition can stay marked as replaying when a queued replay fails to start | https://github.com/Cratis/Chronicle/issues/7409 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:30:48 | None |
 | One failed partition can stop an observer from getting its live subscription back after a server stops | https://github.com/Cratis/Chronicle/issues/7408 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:52:02 | None |
 | A webhook with a secret looks changed at every registration | https://github.com/Cratis/Chronicle/issues/7407 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 0:54:33 | None |
-| Projections store an empty date when the event and the read model use different date or time types | https://github.com/Cratis/Chronicle/issues/7405 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Projections store an empty date when the event and the read model use different date or time types | https://github.com/Cratis/Chronicle/issues/7405 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 4:28:34 | None |
 | SQL read models cannot store a protected property that is not text | https://github.com/Cratis/Chronicle/issues/7404 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A whole reducer replay across two servers can store read models without their earlier events | https://github.com/Cratis/Chronicle/issues/7402 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | Reading a read model whose projection was rejected reports missing System event store access | https://github.com/Cratis/Chronicle/issues/7400 | None | [woksin](https://github.com/woksin) | None | None | None |
@@ -40,10 +41,10 @@
 | After a server is killed, observers can miss the last stored event until another event is appended | https://github.com/Cratis/Chronicle/issues/7397 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Adding an event store subscription fails when the target event store doesn't exist yet | https://github.com/Cratis/Chronicle/issues/7396 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:18:26 | None |
 | Read models stored in an external service can be wrong after replay, repeated delivery, joins and composite keys | https://github.com/Cratis/Chronicle/issues/7395 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Read models return a date with a time of day, which some clients cannot read | https://github.com/Cratis/Chronicle/issues/7394 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Read models return a date with a time of day, which some clients cannot read | https://github.com/Cratis/Chronicle/issues/7394 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 10:11:59 | None |
 | Protected dates, times and durations are stored as an empty value in MongoDB read models | https://github.com/Cratis/Chronicle/issues/7393 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 4:39:44 | None |
 | Observers of an in-memory read model stop receiving updates when its schema or index changes | https://github.com/Cratis/Chronicle/issues/7392 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Federation: a kernel cannot re-enroll when its installed identity can no longer be unwrapped | https://github.com/Cratis/Chronicle/issues/7391 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| Federation: a kernel cannot re-enroll when its installed identity can no longer be unwrapped | https://github.com/Cratis/Chronicle/issues/7391 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 10:21:09 | None |
 | The kernel takes over a minute to accept connections with many event stores | https://github.com/Cratis/Chronicle/issues/7390 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Show when a partition waits for its client instead of showing it as failed | https://github.com/Cratis/Chronicle/issues/7389 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A server that stops while it holds a client's connection is recorded as a handler failure | https://github.com/Cratis/Chronicle/issues/7388 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
@@ -51,7 +52,7 @@
 | An observer can skip a stored event when a server is killed | https://github.com/Cratis/Chronicle/issues/7386 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5:01:40 | None |
 | Registrations do not share a provenance inventory while reads of an unmarked database are queued | https://github.com/Cratis/Chronicle/issues/7384 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Read-model registration after a kernel restart inventories every event store once per caller, one at a time | https://github.com/Cratis/Chronicle/issues/7381 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 3:12:49 | None |
-| A client that stops during a delivery can be recorded as a failed partition | https://github.com/Cratis/Chronicle/issues/7382 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| A client that stops during a delivery can be recorded as a failed partition | https://github.com/Cratis/Chronicle/issues/7382 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 2 days, 13:50:28 | None |
 | A temporary refusal looks the same to a client as a denial of access | https://github.com/Cratis/Chronicle/issues/7380 | None | [woksin](https://github.com/woksin) | None | None | None |
 | The .NET import client ends on a lost connection after completing or abandoning, and drops the kernel's reason | https://github.com/Cratis/Chronicle/issues/7379 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A webhook retry that starts after its replay bound reports an undelivered event as handled | https://github.com/Cratis/Chronicle/issues/7378 | None | [woksin](https://github.com/woksin) | None | None | None |
@@ -240,7 +241,7 @@
 | Event statistics on existing SQL stores leave out events from before the upgrade | https://github.com/Cratis/Chronicle/issues/7159 | [einari](https://github.com/einari), [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | 5:10:43 | 1 day, 4:28:21 | None |
 | A count in a join keeps the events of the earlier source when the link moves to another source | https://github.com/Cratis/Chronicle/issues/7158 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Joins on a time can update the wrong read model instance when the times differ only in seconds or fractions | https://github.com/Cratis/Chronicle/issues/7156 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 5:34:00 | None |
-| An append with schedules that is confirmed after a lost connection reports no schedule results | https://github.com/Cratis/Chronicle/issues/7155 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| An append with schedules that is confirmed after a lost connection reports no schedule results | https://github.com/Cratis/Chronicle/issues/7155 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7 days, 7:12:14 | None |
 | A reducer can count events twice after a lost observer-wide catch-up is recovered | https://github.com/Cratis/Chronicle/issues/7153 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
 | A subscription row that still names another source makes the forwarding observer skip events | https://github.com/Cratis/Chronicle/issues/7152 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 6:18:01 | None |
 | Keep an observer's standbys when a client disconnects before one of them takes over | https://github.com/Cratis/Chronicle/issues/7151 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 9:49:11 | None |
@@ -285,11 +286,9 @@
 | Integration test output does not say when the kernel exited because it lost its single-writer lease | https://github.com/Cratis/Chronicle/issues/7104 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 13:07:43 | None |
 | An observer is released from a replay that could not be abandoned on every silo | https://github.com/Cratis/Chronicle/issues/7103 | None | [woksin](https://github.com/woksin) | None | None | None |
 | TimeOnly loses its sub-millisecond digits in MongoDB read models | https://github.com/Cratis/Chronicle/issues/7102 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| An observer advances past a replay whose finalization failed | https://github.com/Cratis/Chronicle/issues/7101 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
+| An observer advances past a replay whose finalization failed | https://github.com/Cratis/Chronicle/issues/7101 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7 days, 17:53:00 | None |
 | Federation certificate reads queue behind a stalled key store lookup | https://github.com/Cratis/Chronicle/issues/7100 | None | [woksin](https://github.com/woksin) | None | None | None |
 | Standby client is forgotten when the silo stops while its observer wakes from dormancy | https://github.com/Cratis/Chronicle/issues/7099 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 1:59:27 | None |
 | Observer waking from dormancy can wait on itself when a write for another partition fails while the gap is delivered | https://github.com/Cratis/Chronicle/issues/7098 | None | [woksin](https://github.com/woksin) | None | None | None |
 | A required constraint reindex can be lost when the kernel restarts before its job is stored | https://github.com/Cratis/Chronicle/issues/7096 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| A missing subscription row makes the forwarding observer move past events without forwarding them | https://github.com/Cratis/Chronicle/issues/7095 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 2:45:50 | None |
-| A second failure of a partition can make its retry skip the first failed event | https://github.com/Cratis/Chronicle/issues/7094 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 1 day, 14:13:40 | None |
-| An 
+| A missing subscription row makes the forwarding observer move past events without forwarding them | https://github.com/Cratis/Chronicle/issues/7095 | [woksin](https://
