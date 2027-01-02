@@ -3,17 +3,18 @@
 | Metric | Average | Median | 90th percentile |
 | --- | --- | --- | ---: |
 | Time to first response | 3 days, 22:54:48 | 11:02:31 | 9 days, 9:52:17 |
-| Time to close | 2 days, 19:30:47 | 1 day, 0:17:26 | 7 days, 13:47:00 |
+| Time to close | 2 days, 19:36:06 | 1 day, 0:17:26 | 7 days, 13:59:41 |
 | Time to answer | None | None | None |
 
 | Metric | Count |
 | --- | ---: |
-| Number of items that remain open | 396 |
-| Number of items closed | 604 |
+| Number of items that remain open | 397 |
+| Number of items closed | 603 |
 | Total number of items created | 1000 |
 
 | Title | URL | Assignee | Author | Time to first response | Time to close | Time to answer |
 | --- | --- | --- | --- | --- | --- | --- |
+| Register everything through the registration inbox and host observers per event store, so a client starts without waiting | https://github.com/Cratis/Chronicle/issues/7439 | None | [einari](https://github.com/einari) | None | None | None |
 | Fix the failing ".NET Build & Integration" workflow in Cratis/Chronicle | https://github.com/Cratis/Chronicle/issues/7438 | None | [cratis-direct[bot]](https://github.com/cratis-direct[bot]) | None | None | None |
 | A child with a composite key that holds a number is duplicated instead of updated | https://github.com/Cratis/Chronicle/issues/7436 | None | [einari](https://github.com/einari) | None | 0:53:05 | None |
 | Publish the Chronicle server as a download for Windows, macOS and Linux, so applications can run without Docker | https://github.com/Cratis/Chronicle/issues/7435 | None | [woksin](https://github.com/woksin) | None | None | None |
@@ -290,6 +291,4 @@
 | Integration test output does not say when the kernel exited because it lost its single-writer lease | https://github.com/Cratis/Chronicle/issues/7104 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 13:07:43 | None |
 | An observer is released from a replay that could not be abandoned on every silo | https://github.com/Cratis/Chronicle/issues/7103 | None | [woksin](https://github.com/woksin) | None | None | None |
 | TimeOnly loses its sub-millisecond digits in MongoDB read models | https://github.com/Cratis/Chronicle/issues/7102 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | None | None |
-| An observer advances past a replay whose finalization failed | https://github.com/Cratis/Chronicle/issues/7101 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin) | None | 7 days, 17:53:00 | None |
-| Federation certificate reads queue behind a stalled key store lookup | https://github.com/Cratis/Chronicle/issues/7100 | None | [woksin](https://github.com/woksin) | None | None | None |
-| Standby client 
+| An observer advances past a replay whose finalization failed | https://github.com/Cratis/Chronicle/issues/7101 | [woksin](https://github.com/woksin) | [woksin](https://github.com/woksin)
